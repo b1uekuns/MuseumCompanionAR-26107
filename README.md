@@ -15,21 +15,36 @@ App AR đồng hành tại triển lãm: quét thẻ hiện vật để xem mô 
 2. In bộ thẻ `TheHienVat_A5_DenTrang.pdf` (cũng ở mục Releases): giấy A4 ngang, in đen trắng, tỉ lệ 100%, cắt theo dấu góc.
 3. Mở app, cho phép camera, chọn độ tuổi, xem hướng dẫn nhanh (bấm nút **?** để xem lại), rồi quét thẻ.
 
-## 1. Lấy project về máy (lần đầu)
+## 1. Mở mã nguồn trong Unity
+
+> **Clone xong chưa mở được ngay.** Repo không kèm gói Vuforia (138 MB, giấy phép của PTC không cho đăng lại) và license key. Mở Unity trước khi làm bước 2 sẽ gặp lỗi *Project has invalid dependencies*. Nếu chỉ muốn dùng thử app, làm theo mục 0.
+
+**Bước 1. Clone bằng Git.** File *Download ZIP* có thể thiếu mô hình, ảnh và âm thanh, vì các file này nằm trong Git LFS.
 
 ```bash
 git lfs install                 # chỉ cần làm 1 lần trên mỗi máy
-git clone <link-repo>
+git clone https://github.com/b1uekuns/MuseumCompanionAR-26107.git
 ```
-
-Mở **Unity Hub**, chọn **Add**, trỏ tới thư mục `MuseumCompanionAR`, rồi mở bằng Unity `6000.5.0f1`. Lần mở đầu tiên mất vài phút để Unity tạo thư mục `Library`.
 
 > Nếu ảnh và mô hình chỉ là file text vài dòng, máy đó chưa cài Git LFS. Chạy `git lfs install` rồi `git lfs pull`.
 
-## 2. Vuforia (đã cài sẵn: Vuforia Engine 11.4.4)
+**Bước 2. Thêm gói Vuforia 11.4.4.** Đăng nhập developer.vuforia.com, vào **Downloads**, tải bản cho Unity: `add-vuforia-package-11-4-4.unitypackage`. Gói `.tgz` cần dùng nằm bên trong file này. Chép file vừa tải vào thư mục `MuseumCompanionAR-26107`, mở PowerShell tại thư mục đó rồi chạy:
 
-- Package khai báo trong `Packages/manifest.json` là `file:com.ptc.vuforia.engine-11.4.4.tgz`. File `.tgz` (138 MB) **không có trong repo** (giấy phép của PTC). Tải **Vuforia Engine 11.4.4 for Unity** tại developer.vuforia.com (mục Downloads > SDK, bản cũ ở Archive), chép file `.tgz` vào thư mục `Packages/`, rồi mới mở Unity.
-- **License key không có trong repo.** Tạo key miễn phí (Basic) ở developer.vuforia.com > Plan & Licenses, ghi key vào file `Tools/vuforia_license.txt` (tự tạo thư mục `Tools/`) (đã có trong `.gitignore`). Lệnh build **Museum > Build > Android APK** tự gán key trước khi build và xóa lại sau khi build xong, nên key không bao giờ bị commit.
+```powershell
+tar -xzf add-vuforia-package-11-4-4.unitypackage "*4bbe65a3189fc4fd2ab6216ed72509fb/asset"
+Move-Item 4bbe65a3189fc4fd2ab6216ed72509fb\asset Packages\com.ptc.vuforia.engine-11.4.4.tgz
+```
+
+Xong bước này, `Packages/` có file `com.ptc.vuforia.engine-11.4.4.tgz` nặng khoảng 138 MB. Trên macOS, thay dòng thứ hai bằng `mv 4bbe65a3189fc4fd2ab6216ed72509fb/asset Packages/com.ptc.vuforia.engine-11.4.4.tgz`.
+
+**Bước 3. Thêm license key.** Tạo key miễn phí (Basic) ở developer.vuforia.com > **Plan & Licenses**, tạo file `Tools/vuforia_license.txt` (tự tạo thư mục `Tools/` nếu chưa có) và dán key vào đó.
+
+**Bước 4. Mở project.** Mở **Unity Hub**, chọn **Add**, trỏ tới thư mục `MuseumCompanionAR-26107`, rồi mở bằng Unity `6000.5.0f1`. Lần mở đầu tiên mất vài phút để Unity tạo thư mục `Library`.
+
+## 2. Vuforia Engine 11.4.4
+
+- Package khai báo trong `Packages/manifest.json` là `file:com.ptc.vuforia.engine-11.4.4.tgz`, nên file `.tgz` phải có trong `Packages/` trước khi mở Unity (mục 1, bước 2).
+- **License key không có trong repo.** Key nằm trong `Tools/vuforia_license.txt` (mục 1, bước 3), file này đã có trong `.gitignore`. Lệnh build **Museum > Build > Android APK** tự gán key trước khi build và xóa lại sau khi build xong, nên key không bao giờ bị commit.
 - Muốn chạy thử trong Editor: chạy **Museum > Setup > Apply Vuforia license**; trước khi commit chạy **Museum > Setup > Clear Vuforia license from project**.
 - Scene `ARScan` đã có **ARCamera** và **TargetLoader**. Target được tạo lúc chạy từ ảnh `Assets/_Project/Resources/Targets/<targetName>.jpg`, nên **không cần database từ Target Manager**.
 - Test bằng webcam: chọn ARCamera, bấm *Open Vuforia Engine Configuration*, mục **Play Mode** chọn **Webcam**, rồi bấm Play và giơ thẻ trước webcam.
@@ -51,6 +66,7 @@ Mở **Unity Hub**, chọn **Add**, trỏ tới thư mục `MuseumCompanionAR`, 
 
 | Lỗi | Cách xử lý |
 |---|---|
+| `Project has invalid dependencies`, `com.ptc.vuforia.engine ... cannot be found` | Chưa có gói Vuforia trong `Packages/`: làm bước 2 ở mục 1 |
 | `adb devices` không thấy điện thoại | Đổi cáp hoặc cổng USB, chấp nhận lại hộp thoại gỡ lỗi; hoặc chép file APK sang điện thoại để cài |
 | `Android SDK not found` | Cài lại module Android Build Support trong Unity Hub (tick cả OpenJDK và SDK/NDK) |
 | App mở ra màn hình đen ở scene quét | Chưa cấp quyền camera, hoặc build khi chưa có `Tools/vuforia_license.txt` (hay build bằng nút Build And Run) |

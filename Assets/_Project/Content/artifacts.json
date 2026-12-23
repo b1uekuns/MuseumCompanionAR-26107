@@ -1,0 +1,2025 @@
+{
+  "artifacts": [
+    {
+      "id": "dongson_drum_ngoclu",
+      "displayName": "Trống đồng Ngọc Lũ",
+      "zone": "DongSon",
+      "order": 1,
+      "isCore": true,
+      "targetName": "A01_TrongDongNgocLu",
+      "period": "Văn hóa Đông Sơn, cách nay khoảng 2.000–2.500 năm",
+      "origin": "Phát hiện khoảng năm 1893–1894 khi đắp đê Trần Thủy, sau đó được lưu giữ tại làng Ngọc Lũ (Hà Nam). Hiện trưng bày tại Bảo tàng Lịch sử Quốc gia (mã hiện vật LSb.5722). Mô hình 3D trong app do nhóm dựng theo hiện vật trưng bày tại Bảo tàng Mỹ thuật Việt Nam.",
+      "description": {
+        "child": "Đây là trống đồng Ngọc Lũ, một chiếc trống rất to làm bằng đồng và đã hơn 2.000 tuổi! Ngày xưa, người Việt cổ đánh trống này trong các lễ hội. Em hãy nhìn lên mặt trống: chính giữa có một ngôi sao, xung quanh có những chú chim đang bay và những người đang nhảy múa.",
+        "student": "Trống đồng Ngọc Lũ thuộc văn hóa Đông Sơn, có niên đại khoảng 2.000–2.500 năm. Trống mang tên làng Ngọc Lũ (Hà Nam), nơi từng lưu giữ trống. Chính giữa mặt trống là ngôi sao 14 cánh, bao quanh là các vành hoa văn khắc họa người hóa trang lông chim, nhà sàn, cảnh giã gạo và đàn chim Lạc đang bay. Trống vừa là nhạc cụ dùng trong lễ hội, vừa là biểu tượng quyền lực của thủ lĩnh.",
+        "adult": "Trống đồng Ngọc Lũ là một trong những trống Đông Sơn đẹp và nguyên vẹn nhất từng được tìm thấy, được công nhận là Bảo vật quốc gia trong đợt đầu tiên (năm 2012). Trống được đúc bằng hợp kim đồng, có bốn quai chia thành hai cặp, niên đại khoảng thế kỷ III–II trước Công nguyên. Hệ thống hoa văn trên mặt và thân trống phản ánh đời sống nông nghiệp lúa nước, tín ngưỡng và nghi lễ của cư dân Việt cổ: đoàn người hóa trang lông chim, nhà sàn mái cong, cảnh giã gạo, đánh trống và những chiếc thuyền trên thân trống. Đây là nguồn tư liệu quý để tìm hiểu xã hội thời Hùng Vương."
+      },
+      "clue": {
+        "child": "Hãy tìm một chiếc trống thật to, giữa mặt trống có một ngôi sao!",
+        "student": "Hiện vật này vừa là nhạc cụ vừa là biểu tượng quyền lực, giữa mặt của nó có ngôi sao 14 cánh.",
+        "adult": "Hãy tìm bảo vật quốc gia mang tên một ngôi làng ở Hà Nam, nổi tiếng với đàn chim Lạc bay quanh ngôi sao trung tâm."
+      },
+      "hotspots": [
+        {
+          "id": "star",
+          "title": "Ngôi sao 14 cánh",
+          "localPosition": {
+            "x": 0.0,
+            "y": 1.0,
+            "z": 0.0
+          },
+          "description": {
+            "child": "Ngôi sao ở giữa mặt trống giống như ông mặt trời đang tỏa nắng.",
+            "student": "Ngôi sao 14 cánh ở trung tâm thường được hiểu là hình ảnh mặt trời, thể hiện tín ngưỡng thờ mặt trời của cư dân nông nghiệp.",
+            "adult": "Ngôi sao 14 cánh ở trung tâm mặt trống, thường được lý giải là biểu tượng mặt trời, gắn với tín ngưỡng nông nghiệp lúa nước."
+          },
+          "anchor": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "id": "lac_birds",
+          "title": "Đàn chim Lạc",
+          "localPosition": {
+            "x": 0.4,
+            "y": 1.0,
+            "z": 0.0
+          },
+          "description": {
+            "child": "Những chú chim mỏ dài đang bay vòng quanh mặt trống.",
+            "student": "Chim Lạc mỏ dài, chân cao được khắc ở vành ngoài, bay quanh ngôi sao trung tâm.",
+            "adult": "Vành ngoài khắc đàn chim Lạc mỏ dài, cánh xòe, bay quanh ngôi sao, một biểu tượng quen thuộc của văn hóa Đông Sơn."
+          },
+          "anchor": [
+            0.72,
+            1,
+            0
+          ]
+        },
+        {
+          "id": "feather_people",
+          "title": "Người hóa trang lông chim",
+          "localPosition": {
+            "x": 0.25,
+            "y": 1.0,
+            "z": 0.15
+          },
+          "description": {
+            "child": "Những người đội mũ lông chim đang nhảy múa trong ngày hội.",
+            "student": "Đoàn người hóa trang lông chim đang múa, đánh trống, thổi khèn, gợi lại cảnh lễ hội.",
+            "adult": "Đoàn người hóa trang lông chim trong nghi lễ, cùng nhà sàn mái cong và cảnh giã gạo, phản ánh đời sống tinh thần của cư dân Việt cổ."
+          },
+          "anchor": [
+            0,
+            1,
+            -0.45
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Ở giữa mặt trống đồng Ngọc Lũ có hình gì?",
+          "options": [
+            "Ngôi sao nhiều cánh",
+            "Mặt trăng",
+            "Bông sen",
+            "Con rồng"
+          ],
+          "correctIndex": 0,
+          "explanation": "Chính giữa mặt trống là ngôi sao 14 cánh.",
+          "ages": "All"
+        },
+        {
+          "question": "Trống đồng Ngọc Lũ được làm bằng chất liệu gì?",
+          "options": [
+            "Gỗ",
+            "Đồng",
+            "Đá",
+            "Gốm"
+          ],
+          "correctIndex": 1,
+          "explanation": "Trống được đúc bằng hợp kim đồng.",
+          "ages": "All"
+        },
+        {
+          "question": "Ngày xưa người Việt cổ dùng trống đồng để làm gì?",
+          "options": [
+            "Nấu cơm",
+            "Đánh trong lễ hội",
+            "Đựng nước",
+            "Làm ghế ngồi"
+          ],
+          "correctIndex": 1,
+          "explanation": "Trống đồng được đánh trong các lễ hội và nghi lễ.",
+          "ages": "Child"
+        },
+        {
+          "question": "Trống đồng Ngọc Lũ thuộc nền văn hóa nào?",
+          "options": [
+            "Sa Huỳnh",
+            "Óc Eo",
+            "Đông Sơn",
+            "Phùng Nguyên"
+          ],
+          "correctIndex": 2,
+          "explanation": "Trống Ngọc Lũ là hiện vật tiêu biểu của văn hóa Đông Sơn.",
+          "ages": "Student,Adult"
+        },
+        {
+          "question": "Loài chim nào được khắc bay quanh mặt trống?",
+          "options": [
+            "Chim Lạc",
+            "Chim công",
+            "Chim én",
+            "Đại bàng"
+          ],
+          "correctIndex": 0,
+          "explanation": "Đàn chim Lạc mỏ dài bay quanh ngôi sao trung tâm.",
+          "ages": "Student,Adult"
+        },
+        {
+          "question": "Trống đồng Ngọc Lũ hiện được trưng bày ở đâu?",
+          "options": [
+            "Bảo tàng Lịch sử Quốc gia",
+            "Bảo tàng Mỹ thuật Việt Nam",
+            "Bảo tàng Dân tộc học Việt Nam",
+            "Bảo tàng Hà Nội"
+          ],
+          "correctIndex": 0,
+          "explanation": "Trống đang được trưng bày tại Bảo tàng Lịch sử Quốc gia (Hà Nội).",
+          "ages": "Adult"
+        }
+      ],
+      "yearFrom": -300,
+      "yearTo": -100,
+      "tapAction": "drum"
+    },
+    {
+      "id": "dongson_jar_daothinh",
+      "displayName": "Thạp đồng Đào Thịnh",
+      "zone": "DongSon",
+      "order": 2,
+      "isCore": true,
+      "targetName": "A02_ThapDongDaoThinh",
+      "period": "Văn hóa Đông Sơn, khoảng thế kỷ III–II trước Công nguyên",
+      "origin": "Phát hiện năm 1961 tại xã Đào Thịnh (huyện Trấn Yên, tỉnh Yên Bái), bên bờ sông Hồng. Hiện trưng bày tại Bảo tàng Lịch sử Quốc gia (mã LSb.32967). Bảo vật quốc gia từ năm 2012.",
+      "description": {
+        "child": "Đây là thạp đồng Đào Thịnh, một chiếc thùng đồng thật to có nắp hình nón. Người Việt cổ dùng thạp để đựng thóc gạo, đồ quý. Trên nắp có những bức tượng người nhỏ xíu, còn quanh thân thạp có những con thuyền chở các chiến binh!",
+        "student": "Thạp đồng Đào Thịnh được tìm thấy năm 1961 bên bờ sông Hồng (Yên Bái). Thân thạp hình trụ, vai hơi phình rồi thu dần về đáy; miệng rộng 61 cm, đáy 60 cm. Nắp hình nón cụt, chính giữa là mặt trời 12 tia, quanh nắp có 4 cặp tượng người. Thân thạp được trang trí nhiều băng hoa văn, nổi bật là đoàn thuyền chở chiến binh. Thạp dùng để đựng lương thực và đồ quý, đôi khi được dùng trong nghi lễ.",
+        "adult": "Thạp đồng Đào Thịnh là một trong những thạp Đông Sơn lớn và đẹp nhất từng được phát hiện: cao 98 cm, đường kính miệng 61 cm, đáy 60 cm; được công nhận Bảo vật quốc gia năm 2012. Năm 1961, một người dân xã Đào Thịnh tình cờ tìm thấy thạp ở chỗ bờ sông Hồng bị sạt lở; bên trong có một thạp nhỏ hơn cùng tro và răng người, nên nhiều nhà nghiên cứu cho rằng thạp từng được dùng trong mai táng. Nắp hình nón cụt, đỉnh nắp là mặt trời 12 tia, bao quanh bởi 11 vành hoa văn và 4 khối tượng nam nữ giao hoan (nam đóng khố, đeo dao găm; nữ mặc váy ngắn), thể hiện tín ngưỡng phồn thực: cầu mong con người và mùa màng sinh sôi. Thân thạp có 25 băng hoa văn: răng cưa, vòng tròn tiếp tuyến, chim Lạc và 6 chiếc thuyền chở chiến binh cầm cung, giáo, rìu chiến, phản ánh đời sống sông nước và sức mạnh của cộng đồng cư dân Việt cổ."
+      },
+      "clue": {
+        "child": "Hãy tìm một chiếc thùng đồng to có nắp hình nón, trên nắp có những bức tượng người tí hon!",
+        "student": "Hiện vật này dùng để đựng lương thực, nắp có mặt trời 12 tia và 4 cặp tượng người.",
+        "adult": "Tìm bảo vật Đông Sơn tìm thấy bên bờ sông Hồng năm 1961, thân khắc đoàn thuyền chiến."
+      },
+      "hotspots": [
+        {
+          "id": "sun12",
+          "title": "Mặt trời 12 tia",
+          "localPosition": {
+            "x": 0,
+            "y": 0.917,
+            "z": 0
+          },
+          "description": {
+            "child": "Giữa nắp có hình ông mặt trời với 12 tia nắng.",
+            "student": "Đỉnh nắp hình nón cụt là mặt trời 12 tia, bao quanh bởi nhiều vành hoa văn tròn.",
+            "adult": "Mặt trời 12 tia ở đỉnh nắp, bao quanh là 11 vành hoa văn, lặp lại biểu tượng mặt trời quen thuộc trên trống đồng."
+          },
+          "anchor": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "id": "couples",
+          "title": "Tượng người trên nắp",
+          "localPosition": {
+            "x": 0.141,
+            "y": 0.95,
+            "z": 0.141
+          },
+          "description": {
+            "child": "Trên nắp có những bức tượng người nhỏ xíu.",
+            "student": "Bốn cặp tượng người nam và nữ được đúc trên sườn nắp, cách đều nhau.",
+            "adult": "Bốn khối tượng nam nữ giao hoan (nam đóng khố, đeo dao găm; nữ mặc váy ngắn) thể hiện tín ngưỡng phồn thực, cầu cho sự sinh sôi của con người và mùa màng."
+          },
+          "anchor": [
+            0,
+            1,
+            -0.69
+          ]
+        },
+        {
+          "id": "boats",
+          "title": "Đoàn thuyền chiến",
+          "localPosition": {
+            "x": 0.316,
+            "y": 0.45,
+            "z": 0
+          },
+          "description": {
+            "child": "Quanh thân thạp có những con thuyền chở người.",
+            "student": "Băng hoa văn giữa thân khắc những chiếc thuyền chở chiến binh.",
+            "adult": "Băng giữa thân khắc 6 chiếc thuyền chiến mũi cong, chở chiến binh đội mũ lông chim cầm cung, giáo, rìu chiến; phía trên có chim bay, cho thấy vai trò quan trọng của sông nước trong đời sống người Đông Sơn."
+          },
+          "anchor": [
+            0,
+            0.46,
+            -1
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Thạp đồng Đào Thịnh dùng để làm gì?",
+          "options": [
+            "Đựng thóc gạo, đồ quý",
+            "Nấu canh",
+            "Làm trống",
+            "Làm mũ"
+          ],
+          "correctIndex": 0,
+          "explanation": "Thạp là đồ đựng lương thực và đồ quý của người Việt cổ.",
+          "ages": "All"
+        },
+        {
+          "question": "Trên nắp thạp Đào Thịnh có gì?",
+          "options": [
+            "Tượng người",
+            "Tượng rồng",
+            "Hoa sen",
+            "Không có gì"
+          ],
+          "correctIndex": 0,
+          "explanation": "Trên nắp có 4 cặp tượng người.",
+          "ages": "Child,Student"
+        },
+        {
+          "question": "Hình gì nằm ở giữa nắp thạp?",
+          "options": [
+            "Mặt trăng",
+            "Mặt trời 12 tia",
+            "Con cá",
+            "Ngôi nhà"
+          ],
+          "correctIndex": 1,
+          "explanation": "Giữa nắp là mặt trời 12 tia.",
+          "ages": "All"
+        },
+        {
+          "question": "Thạp đồng Đào Thịnh được tìm thấy bên bờ con sông nào?",
+          "options": [
+            "Sông Mã",
+            "Sông Hồng",
+            "Sông Đà",
+            "Sông Cửu Long"
+          ],
+          "correctIndex": 1,
+          "explanation": "Thạp được tìm thấy năm 1961 ở Đào Thịnh (Yên Bái), bên bờ sông Hồng.",
+          "ages": "Student,Adult"
+        },
+        {
+          "question": "Hình ảnh nào được khắc ở băng giữa thân thạp?",
+          "options": [
+            "Thuyền chở chiến binh",
+            "Ngựa kéo xe",
+            "Voi chiến",
+            "Cây tre"
+          ],
+          "correctIndex": 0,
+          "explanation": "Băng giữa thân khắc đoàn thuyền chở chiến binh.",
+          "ages": "Student,Adult"
+        },
+        {
+          "question": "Bốn khối tượng nam nữ trên nắp thạp thể hiện tín ngưỡng gì?",
+          "options": [
+            "Thờ thần biển",
+            "Phồn thực, cầu sinh sôi",
+            "Thờ thần núi",
+            "Thờ Phật"
+          ],
+          "correctIndex": 1,
+          "explanation": "Tượng nam nữ thể hiện tín ngưỡng phồn thực, cầu mong sinh sôi nảy nở.",
+          "ages": "Adult"
+        }
+      ],
+      "yearFrom": -300,
+      "yearTo": -100
+    },
+    {
+      "id": "dongson_axe",
+      "displayName": "Rìu đồng lưỡi xéo",
+      "zone": "DongSon",
+      "order": 3,
+      "isCore": true,
+      "targetName": "A03_RiuDong",
+      "period": "Văn hóa Đông Sơn, cách nay khoảng 2.000–2.500 năm",
+      "origin": "Loại rìu tiêu biểu của văn hóa Đông Sơn, tìm thấy ở nhiều di chỉ thuộc lưu vực sông Hồng, sông Mã, sông Cả (Bắc Bộ, Bắc Trung Bộ). Mô hình 3D trong app do nhóm dựng theo hiện vật trưng bày tại Bảo tàng Mỹ thuật Việt Nam.",
+      "description": {
+        "child": "Đây là chiếc rìu bằng đồng của người Việt cổ. Lưỡi rìu cong lệch sang một bên trông giống chiếc hia (giày) của các ông quan. Phía trên có một lỗ để tra cán gỗ vào.",
+        "student": "Rìu lưỡi xéo (còn gọi là rìu hình hia) là loại rìu đặc trưng của văn hóa Đông Sơn: lưỡi rộng, cong và lệch hẳn về một phía. Rìu có họng rỗng để tra cán gỗ. Rìu vừa là công cụ chặt, đẽo, vừa là vũ khí; nhiều chiếc được trang trí hoa văn rất đẹp nên có thể được dùng trong nghi lễ.",
+        "adult": "Rìu lưỡi xéo là một trong những loại hiện vật tiêu biểu nhất của văn hóa Đông Sơn. Dáng lưỡi lệch, cong hình hia giúp tăng lực chém, đồng thời tạo nên vẻ đẹp riêng. Rìu được đúc bằng khuôn hai mang, có họng tra cán hình bầu dục. Những chiếc rìu có hoa văn hình học, hươu, thuyền hay cảnh người cầm vũ khí thường được coi là đồ nghi lễ hoặc biểu tượng quyền lực; hình người cầm rìu lưỡi xéo cũng xuất hiện trên mặt trống đồng."
+      },
+      "clue": {
+        "child": "Hãy tìm một chiếc rìu bằng đồng có lưỡi cong như chiếc giày!",
+        "student": "Hiện vật này vừa là công cụ vừa là vũ khí, lưỡi của nó lệch hẳn về một bên.",
+        "adult": "Tìm loại vũ khí có lưỡi hình hia, cũng xuất hiện trong tay các chiến binh trên mặt trống đồng."
+      },
+      "hotspots": [
+        {
+          "id": "blade",
+          "title": "Lưỡi xéo hình hia",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.03,
+            "z": 0.0
+          },
+          "description": {
+            "child": "Lưỡi rìu cong lệch giống chiếc giày.",
+            "student": "Lưỡi rìu rộng, cong và lệch về một phía, gọi là lưỡi xéo hay hình hia.",
+            "adult": "Lưỡi xéo hình hia giúp tăng lực chém và là nét riêng của rìu Đông Sơn."
+          },
+          "anchor": [
+            0.55,
+            1,
+            0.4
+          ]
+        },
+        {
+          "id": "socket",
+          "title": "Họng tra cán",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.11,
+            "z": 0.0
+          },
+          "description": {
+            "child": "Lỗ ở trên để cắm cán gỗ vào.",
+            "student": "Họng rỗng để tra cán gỗ, giúp cầm rìu chắc chắn.",
+            "adult": "Họng tra cán hình bầu dục, đúc liền với thân rìu bằng khuôn hai mang."
+          },
+          "anchor": [
+            -0.5,
+            0.5,
+            -1
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Chiếc rìu này được làm bằng gì?",
+          "options": [
+            "Đồng",
+            "Gỗ",
+            "Nhựa",
+            "Giấy"
+          ],
+          "correctIndex": 0,
+          "explanation": "Rìu được đúc bằng đồng.",
+          "ages": "All"
+        },
+        {
+          "question": "Lưỡi rìu Đông Sơn trông giống vật gì?",
+          "options": [
+            "Chiếc lá",
+            "Chiếc hia (giày)",
+            "Con cá",
+            "Bông hoa"
+          ],
+          "correctIndex": 1,
+          "explanation": "Lưỡi rìu lệch, cong giống chiếc hia nên còn gọi là rìu hình hia.",
+          "ages": "Child,Student"
+        },
+        {
+          "question": "Lỗ rỗng phía trên rìu dùng để làm gì?",
+          "options": [
+            "Treo lên tường",
+            "Tra cán gỗ",
+            "Đổ nước",
+            "Thổi sáo"
+          ],
+          "correctIndex": 1,
+          "explanation": "Họng rỗng để tra cán gỗ.",
+          "ages": "All"
+        },
+        {
+          "question": "Rìu lưỡi xéo được người Đông Sơn dùng vào việc gì?",
+          "options": [
+            "Chỉ để trang trí",
+            "Công cụ, vũ khí và đồ nghi lễ",
+            "Làm tiền",
+            "Làm nhạc cụ"
+          ],
+          "correctIndex": 1,
+          "explanation": "Rìu vừa là công cụ, vừa là vũ khí, nhiều chiếc dùng trong nghi lễ.",
+          "ages": "Student,Adult"
+        },
+        {
+          "question": "Hình người cầm rìu lưỡi xéo xuất hiện ở đâu?",
+          "options": [
+            "Trên mặt trống đồng",
+            "Trên bát men ngọc",
+            "Trên ấm Bát Tràng",
+            "Trên tiền giấy"
+          ],
+          "correctIndex": 0,
+          "explanation": "Các chiến binh trên trống đồng cầm rìu lưỡi xéo.",
+          "ages": "Adult"
+        }
+      ],
+      "yearFrom": -500,
+      "yearTo": 0
+    },
+    {
+      "id": "dongson_spear",
+      "displayName": "Mũi giáo đồng",
+      "zone": "DongSon",
+      "order": 4,
+      "isCore": true,
+      "targetName": "A04_MuiGiaoDong",
+      "period": "Văn hóa Đông Sơn, cách nay khoảng 2.000–2.500 năm",
+      "origin": "Vũ khí phổ biến trong các di chỉ Đông Sơn ở Bắc Bộ và Bắc Trung Bộ, nhiều chiếc được tìm thấy trong mộ cùng rìu, dao găm. Mô hình 3D trong app do nhóm dựng theo hiện vật trưng bày tại Bảo tàng Mỹ thuật Việt Nam.",
+      "description": {
+        "child": "Đây là mũi giáo bằng đồng. Người Việt cổ gắn mũi giáo lên một cây gậy dài để săn bắt và bảo vệ làng xóm.",
+        "student": "Mũi giáo đồng Đông Sơn có lưỡi dài hình lá, sống giữa nổi gờ cho chắc, phía dưới là họng tròn để tra vào cán gỗ dài. Giáo là vũ khí đâm, dùng khi săn bắn và chiến đấu. Số lượng lớn mũi giáo được tìm thấy cho thấy người Đông Sơn có lực lượng chiến binh để bảo vệ cộng đồng.",
+        "adult": "Giáo là loại vũ khí tấn công phổ biến nhất của người Đông Sơn. Mũi giáo có lưỡi hình lá hoặc hình búp đa, sống giữa nổi cao, họng tra cán hình tròn hoặc bầu dục, nhiều chiếc trang trí hoa văn chữ S, thừng bện. Giáo thường được chôn theo người chết cùng rìu, dao găm, phản ánh địa vị và vai trò chiến binh. Sự phong phú của vũ khí Đông Sơn gắn với nhu cầu tự vệ và quá trình hình thành nhà nước Văn Lang – Âu Lạc."
+      },
+      "clue": {
+        "child": "Hãy tìm một vũ khí bằng đồng nhọn như chiếc lá, được gắn lên cây gậy dài!",
+        "student": "Vũ khí này có lưỡi hình lá và sống giữa nổi gờ, dùng để đâm.",
+        "adult": "Tìm vũ khí tấn công phổ biến nhất của chiến binh Đông Sơn, thường chôn theo cùng rìu và dao găm."
+      },
+      "hotspots": [
+        {
+          "id": "tip",
+          "title": "Lưỡi hình lá",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.2,
+            "z": 0.0
+          },
+          "description": {
+            "child": "Lưỡi giáo nhọn giống chiếc lá.",
+            "student": "Lưỡi giáo hình lá dài, sắc hai bên.",
+            "adult": "Lưỡi hình lá với sống giữa nổi cao giúp mũi giáo cứng, không bị cong khi đâm."
+          },
+          "anchor": [
+            0,
+            1,
+            0.6
+          ]
+        },
+        {
+          "id": "socket",
+          "title": "Họng tra cán",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.03,
+            "z": 0.0
+          },
+          "description": {
+            "child": "Chỗ để cắm cây gậy dài vào.",
+            "student": "Họng tròn để tra mũi giáo vào cán gỗ dài.",
+            "adult": "Họng tra cán tròn, thường có lỗ chốt để cố định mũi giáo vào cán."
+          },
+          "anchor": [
+            0,
+            1,
+            -0.85
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Mũi giáo được gắn lên vật gì để sử dụng?",
+          "options": [
+            "Cây gậy dài",
+            "Bánh xe",
+            "Chiếc nón",
+            "Cái bát"
+          ],
+          "correctIndex": 0,
+          "explanation": "Mũi giáo được tra vào cán gỗ dài.",
+          "ages": "All"
+        },
+        {
+          "question": "Lưỡi giáo Đông Sơn có hình gì?",
+          "options": [
+            "Hình tròn",
+            "Hình lá",
+            "Hình vuông",
+            "Hình ngôi sao"
+          ],
+          "correctIndex": 1,
+          "explanation": "Lưỡi giáo có hình lá dài.",
+          "ages": "All"
+        },
+        {
+          "question": "Giáo là loại vũ khí dùng để làm gì?",
+          "options": [
+            "Bắn tên",
+            "Đâm",
+            "Ném đá",
+            "Che chắn"
+          ],
+          "correctIndex": 1,
+          "explanation": "Giáo là vũ khí đâm.",
+          "ages": "Student,Adult"
+        },
+        {
+          "question": "Mũi giáo thường được tìm thấy cùng những hiện vật nào trong mộ Đông Sơn?",
+          "options": [
+            "Rìu, dao găm",
+            "Bát, đĩa sứ",
+            "Sách vở",
+            "Tiền xu"
+          ],
+          "correctIndex": 0,
+          "explanation": "Giáo thường được chôn cùng rìu, dao găm.",
+          "ages": "Adult"
+        }
+      ],
+      "yearFrom": -500,
+      "yearTo": 0
+    },
+    {
+      "id": "ceramic_ly_celadon_bowl",
+      "displayName": "Bát men ngọc thời Lý",
+      "zone": "Ceramics",
+      "order": 5,
+      "isCore": true,
+      "targetName": "B01_BatMenNgocLy",
+      "period": "Thời Lý (thế kỷ XI–XIII)",
+      "origin": "Gốm men ngọc được sản xuất ở các lò vùng Thăng Long và châu thổ sông Hồng; nhiều mảnh gốm men ngọc thời Lý được tìm thấy ở Hoàng thành Thăng Long.",
+      "description": {
+        "child": "Đây là chiếc bát men ngọc thời Lý, đã gần 1.000 tuổi! Lớp men màu xanh ngả vàng, bóng mịn giống như ngọc. Em hãy nhìn kỹ lòng bát: có những bông hoa nhỏ nổi lên, còn đáy bát là một bông cúc nhiều cánh.",
+        "student": "Bát men ngọc là dòng gốm tiêu biểu thời Lý (thế kỷ XI–XIII). Men có màu xanh nhờ một lượng nhỏ sắt trong men được nung ở nhiệt độ cao; tùy độ nung, màu men đi từ xanh lục nhạt đến xanh ô liu ngả vàng. Hoa văn thường là sen, cúc, được khắc chìm hoặc in khuôn dưới lớp men. Chiếc bát trên thẻ (Bảo tàng Mỹ thuật Việt Nam) có lòng bát in nổi các cụm hoa lá, đáy là bông cúc nhiều cánh; chân đế nhỏ, cho thấy tay nghề rất cao của người thợ thời Lý.",
+        "adult": "Gốm men ngọc thời Lý đánh dấu đỉnh cao của nghề gốm Đại Việt thời tự chủ. Men ngọc là loại men tro có pha một tỉ lệ nhỏ ô-xít sắt, nung hoàn nguyên ở nhiệt độ cao nên cho màu xanh lục nhạt, trong và sâu. Hoa văn sen, cúc, sóng nước được khắc chìm hoặc in khuôn trong lòng bát, phản ánh ảnh hưởng mạnh mẽ của Phật giáo, quốc giáo thời Lý. Dáng bát thanh mảnh, miệng loe, chân đế thấp và nhỏ là đặc trưng giúp phân biệt với gốm men ngọc Trung Hoa cùng thời. Chiếc bát trên thẻ (thế kỷ XI–XII, Bảo tàng Mỹ thuật Việt Nam) có men xanh ô liu ngả vàng; lòng bát in khuôn nổi các cụm hoa năm cánh và lá quanh thành, đáy là bông cúc nhiều cánh tỏa tia quanh nhụy tròn. Men đọng đậm ở chỗ trũng và mỏng sáng ở chỗ nổi làm hoa văn hiện lên dưới lớp men."
+      },
+      "clue": {
+        "child": "Hãy tìm một chiếc bát màu xanh như ngọc, đáy bát có một bông hoa cúc!",
+        "student": "Hiện vật này có lớp men màu xanh giống ngọc, đáy lòng in nổi hoa cúc, làm vào thời nhà Lý.",
+        "adult": "Tìm dòng gốm thời Lý có men tro pha sắt, hoa văn sen gắn với Phật giáo."
+      },
+      "hotspots": [
+        {
+          "id": "lotus",
+          "title": "Hoa in khuôn trong lòng bát",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.03,
+            "z": 0.0
+          },
+          "description": {
+            "child": "Đáy bát có một bông cúc nhiều cánh, quanh thành bát là những bông hoa nhỏ nổi lên.",
+            "student": "Lòng bát được in khuôn: quanh thành là các cụm hoa lá nổi, đáy là bông cúc nhiều cánh tỏa tia.",
+            "adult": "Hoa văn in khuôn nổi dưới men: đáy lòng là bông cúc nhiều cánh tỏa tia quanh nhụy tròn, thành bát là các cụm hoa năm cánh và lá. Sen và cúc là hai đề tài quen thuộc của gốm thời Lý, gắn với Phật giáo."
+          },
+          "anchor": [
+            0.12,
+            1,
+            0
+          ]
+        },
+        {
+          "id": "glaze",
+          "title": "Men ngọc",
+          "localPosition": {
+            "x": 0.088,
+            "y": 0.075,
+            "z": 0.0
+          },
+          "description": {
+            "child": "Lớp men xanh nhạt, bóng như ngọc.",
+            "student": "Men xanh ngọc nhờ có một chút sắt và được nung ở nhiệt độ cao.",
+            "adult": "Men tro pha ô-xít sắt nung hoàn nguyên; tùy độ nung, men có sắc xanh lục nhạt đến xanh ô liu ngả vàng như chiếc bát này. Men đọng đậm ở chỗ trũng nên hoa văn in nổi hiện rõ."
+          },
+          "anchor": [
+            1,
+            0.8,
+            0
+          ]
+        },
+        {
+          "id": "foot",
+          "title": "Chân đế nhỏ",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "description": {
+            "child": "Chân đế nhỏ xíu giúp bát đứng vững.",
+            "student": "Chân đế nhỏ và thấp làm dáng bát thanh thoát.",
+            "adult": "Chân đế thấp, nhỏ là đặc điểm giúp phân biệt bát men ngọc Lý với gốm Trung Hoa cùng thời."
+          },
+          "anchor": [
+            0,
+            0.04,
+            -1
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Bát men ngọc có màu gì?",
+          "options": [
+            "Xanh như ngọc",
+            "Đỏ",
+            "Đen",
+            "Vàng"
+          ],
+          "correctIndex": 0,
+          "explanation": "Men có màu xanh giống ngọc, từ xanh lục nhạt đến xanh ô liu ngả vàng tùy độ nung.",
+          "ages": "All"
+        },
+        {
+          "question": "Đáy lòng chiếc bát men ngọc này in nổi bông hoa gì?",
+          "options": [
+            "Hoa hồng",
+            "Hoa cúc",
+            "Hoa mai",
+            "Hoa đào"
+          ],
+          "correctIndex": 1,
+          "explanation": "Đáy lòng bát là bông cúc nhiều cánh; sen và cúc là hai đề tài quen thuộc của gốm men ngọc thời Lý.",
+          "ages": "All"
+        },
+        {
+          "question": "Bát men ngọc này được làm vào thời nhà nào?",
+          "options": [
+            "Nhà Lý",
+            "Nhà Nguyễn",
+            "Nhà Hồ",
+            "Nhà Mạc"
+          ],
+          "correctIndex": 0,
+          "explanation": "Đây là gốm thời Lý (thế kỷ XI–XIII).",
+          "ages": "Student,Adult"
+        },
+        {
+          "question": "Vì sao men ngọc có màu xanh?",
+          "options": [
+            "Sơn màu sau khi nung",
+            "Có một chút sắt trong men, nung ở nhiệt độ cao",
+            "Ngâm vào nước lá",
+            "Do để lâu năm"
+          ],
+          "correctIndex": 1,
+          "explanation": "Một lượng nhỏ sắt trong men, nung ở nhiệt độ cao, tạo màu xanh ngọc.",
+          "ages": "Student,Adult"
+        },
+        {
+          "question": "Hoa văn sen trên gốm thời Lý phản ánh ảnh hưởng của tôn giáo nào?",
+          "options": [
+            "Phật giáo",
+            "Thiên Chúa giáo",
+            "Hồi giáo",
+            "Đạo giáo"
+          ],
+          "correctIndex": 0,
+          "explanation": "Phật giáo là quốc giáo thời Lý; hoa sen là biểu tượng của Phật giáo.",
+          "ages": "Adult"
+        }
+      ],
+      "yearFrom": 1009,
+      "yearTo": 1225
+    },
+    {
+      "id": "ceramic_tran_brown_vase",
+      "displayName": "Mảnh thạp gốm hoa nâu",
+      "zone": "Ceramics",
+      "order": 6,
+      "isCore": true,
+      "targetName": "B02_BinhHoaNauTran",
+      "period": "Thời Trần, thế kỷ XIII–XIV",
+      "origin": "Thanh Hóa. Gốm hoa nâu, kích thước 64 × 52,5 × 29 cm (theo bảng tên). Phần còn lại là một mảng thân thạp lớn. Mô hình 3D trong app do nhóm dựng theo hiện vật trưng bày tại Bảo tàng Mỹ thuật Việt Nam.",
+      "description": {
+        "child": "Đây là một mảnh của chiếc thạp gốm rất to thời Trần. Trên mảnh gốm có hai chiến binh đang giao đấu và một chú voi, tất cả được vẽ bằng màu nâu trên nền men trắng ngà.",
+        "student": "Mảnh thạp này thuộc dòng gốm hoa nâu nổi tiếng thời Trần (thế kỷ XIII–XIV). Người thợ khắc hình rồi tô màu nâu, phủ men trắng ngà. Hình hai chiến binh giao đấu, đầu voi và dải lá cho thấy gốm thời Trần không chỉ có hoa lá mà còn kể chuyện về con người.",
+        "adult": "Mảng thân thạp gốm hoa nâu thời Trần tìm thấy ở Thanh Hóa, kích thước 64 × 52,5 × 29 cm. Trang trí gồm dải lá nâu, hai chiến binh giao đấu và đầu voi. Gốm hoa nâu dùng kỹ thuật khắc rồi tô nâu dưới men, có dáng khỏe, nét vẽ phóng khoáng; đề tài chiến binh và voi gợi tinh thần thượng võ của thời đại ba lần đánh thắng quân Nguyên Mông."
+      },
+      "clue": {
+        "child": "Hãy tìm mảnh gốm có hai chú lính đang đánh nhau!",
+        "student": "Hiện vật này là một mảnh gốm vẽ nâu, có hình chiến binh và voi.",
+        "adult": "Tìm mảnh thạp gốm hoa nâu thời Trần với đề tài chiến binh giao đấu."
+      },
+      "hotspots": [
+        {
+          "id": "warriors",
+          "title": "Hai chiến binh giao đấu",
+          "localPosition": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "anchor": [
+            0,
+            0.3,
+            -1
+          ],
+          "description": {
+            "child": "Hai chú lính đang giơ tay đánh nhau, vẽ bằng màu nâu.",
+            "student": "Hai chiến binh giao đấu là đề tài hiếm trên gốm hoa nâu, cho thấy thợ gốm vẽ cả cảnh con người.",
+            "adult": "Cặp chiến binh giao đấu vẽ nâu dưới men: đề tài nhân vật, gợi không khí thượng võ của thời Trần."
+          }
+        },
+        {
+          "id": "leaves",
+          "title": "Dải lá màu nâu",
+          "localPosition": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "anchor": [
+            0.15,
+            0.82,
+            -1
+          ],
+          "description": {
+            "child": "Một hàng lá màu nâu chạy quanh miệng thạp.",
+            "student": "Băng lá tô nâu chạy quanh phần trên của thạp, kiểu trang trí quen thuộc của gốm hoa nâu.",
+            "adult": "Băng lá tô nâu phía trên, chia mảng trang trí theo lối gốm hoa nâu: khắc chìm rồi tô nâu."
+          }
+        },
+        {
+          "id": "glaze",
+          "title": "Men trắng ngà",
+          "localPosition": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "anchor": [
+            0.75,
+            0.55,
+            -1
+          ],
+          "description": {
+            "child": "Lớp men màu trắng ngà phủ lên thạp.",
+            "student": "Men trắng ngà làm nền cho hình vẽ màu nâu nổi bật.",
+            "adult": "Men trắng ngà mỏng, thấm vào xương gốm; nền sáng làm hình nâu nổi rõ."
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Trên mảnh thạp có hình gì?",
+          "options": [
+            "Hai chiến binh giao đấu",
+            "Con rồng",
+            "Hoa sen",
+            "Con thuyền"
+          ],
+          "correctIndex": 0,
+          "explanation": "Mảnh thạp vẽ hai chiến binh giao đấu và đầu voi.",
+          "ages": "All"
+        },
+        {
+          "question": "Hình trên thạp được vẽ bằng màu gì?",
+          "options": [
+            "Xanh lam",
+            "Nâu",
+            "Đỏ",
+            "Vàng"
+          ],
+          "correctIndex": 1,
+          "explanation": "Gốm hoa nâu vẽ hình bằng màu nâu trên nền men trắng ngà.",
+          "ages": "All"
+        },
+        {
+          "question": "Gốm hoa nâu nổi tiếng vào thời nào?",
+          "options": [
+            "Thời Lý",
+            "Thời Trần",
+            "Thời Nguyễn",
+            "Văn hóa Đông Sơn"
+          ],
+          "correctIndex": 1,
+          "explanation": "Gốm hoa nâu là dòng gốm tiêu biểu thời Trần (thế kỷ XIII–XIV).",
+          "ages": "Student,Adult"
+        },
+        {
+          "question": "Ngoài chiến binh, trên mảnh thạp còn có con vật nào?",
+          "options": [
+            "Con voi",
+            "Con hổ",
+            "Con cá",
+            "Con gà"
+          ],
+          "correctIndex": 0,
+          "explanation": "Bên cạnh hai chiến binh có hình đầu voi.",
+          "ages": "Child,Student"
+        },
+        {
+          "question": "Thợ gốm làm hoa văn hoa nâu bằng cách nào?",
+          "options": [
+            "Khắc hình rồi tô nâu, phủ men",
+            "Đắp nổi bằng vàng",
+            "In bằng khuôn giấy",
+            "Vẽ màu lam dưới men"
+          ],
+          "correctIndex": 0,
+          "explanation": "Thợ khắc hình rồi tô màu nâu và phủ men trắng ngà.",
+          "ages": "Adult"
+        }
+      ],
+      "yearFrom": 1226,
+      "yearTo": 1400
+    },
+    {
+      "id": "ceramic_chudau_vase",
+      "displayName": "Bình gốm men lam Chu Đậu",
+      "zone": "Ceramics",
+      "order": 7,
+      "isCore": true,
+      "targetName": "B03_BinhMenLamChuDau",
+      "period": "Thế kỷ XV–XVI (thời Lê sơ – Mạc)",
+      "origin": "Lò gốm Chu Đậu, châu Nam Sách xưa (trước thuộc tỉnh Hải Dương, nay thuộc Hải Phòng). Chiếc bình hoa lam Chu Đậu nổi tiếng nhất hiện ở Bảo tàng Topkapı (Istanbul, Thổ Nhĩ Kỳ).",
+      "description": {
+        "child": "Đây là bình gốm men lam Chu Đậu, trên nền trắng vẽ những hình hoa lá màu xanh lam rất đẹp. Ngày xưa, gốm Chu Đậu được chở bằng thuyền đi bán ở rất nhiều nước xa xôi.",
+        "student": "Gốm hoa lam Chu Đậu (Hải Dương) được vẽ màu xanh lam dưới lớp men trắng trong, phát triển mạnh vào thế kỷ XV–XVI. Gốm Chu Đậu từng được xuất khẩu sang nhiều nước châu Á, Trung Đông. Một chiếc bình Chu Đậu cao 54 cm hiện ở Bảo tàng Topkapı (Thổ Nhĩ Kỳ) có dòng chữ ghi năm 1450 và tên người thợ là Bùi Thị Hý. Bình có thân tròn, cổ cao, thân vẽ hoa mẫu đơn dây leo.",
+        "adult": "Gốm hoa lam Chu Đậu là dòng gốm vẽ lam dưới men (dùng ô-xít coban) đạt trình độ cao nhất của Đại Việt thế kỷ XV–XVI và là mặt hàng xuất khẩu quan trọng. Chiếc bình cao 54 cm ở Bảo tàng Topkapı mang 13 chữ Hán quanh vai: “Thái Hòa bát niên, Nam Sách châu tượng nhân Bùi Thị Hý bút”, tức được vẽ năm 1450 bởi người thợ Bùi Thị Hý ở châu Nam Sách. Năm 1980, một nhà ngoại giao Nhật Bản chú ý đến chiếc bình này; từ đó các nhà khảo cổ Việt Nam tìm lại được dấu tích lò Chu Đậu, dòng gốm từng bị thất truyền sau khi vùng Nam Sách bị tàn phá cuối thế kỷ XVI. Mô hình trong ứng dụng dựng theo bản phục chế chiếc bình này của lò Chu Đậu: thân cầu, cổ cao hình trụ, vai có băng cánh sen và dòng chữ xen mây cuộn, thân vẽ hoa mẫu đơn dây."
+      },
+      "clue": {
+        "child": "Hãy tìm một chiếc bình trắng có hoa lá vẽ màu xanh lam!",
+        "student": "Hiện vật này được vẽ màu lam dưới men, từng được chở đi bán ở nhiều nước xa.",
+        "adult": "Tìm dòng gốm có một chiếc bình ký tên người thợ Bùi Thị Hý, năm 1450, đang ở Thổ Nhĩ Kỳ."
+      },
+      "hotspots": [
+        {
+          "id": "blue",
+          "title": "Vẽ lam dưới men",
+          "localPosition": {
+            "x": 0.13,
+            "y": 0.17,
+            "z": 0.0
+          },
+          "description": {
+            "child": "Những bông hoa mẫu đơn to được vẽ bằng màu xanh lam.",
+            "student": "Thân bình vẽ hoa mẫu đơn dây leo bằng màu lam dưới lớp men trắng trong.",
+            "adult": "Màu lam từ ô-xít coban được vẽ trực tiếp lên cốt gốm trước khi phủ men trong; thân bình vẽ hoa mẫu đơn dây leo, đề tài tượng trưng cho sự giàu sang."
+          },
+          "anchor": [
+            0,
+            0.42,
+            -1
+          ]
+        },
+        {
+          "id": "shoulder",
+          "title": "Dòng chữ trên vai bình",
+          "localPosition": {
+            "x": 0.12,
+            "y": 0.32,
+            "z": 0.0
+          },
+          "description": {
+            "child": "Quanh vai bình có một hàng chữ Hán cho biết ai đã vẽ chiếc bình.",
+            "student": "Quanh vai bình có 13 chữ Hán ghi năm 1450 và tên người thợ Bùi Thị Hý ở châu Nam Sách.",
+            "adult": "Quanh vai là 13 chữ Hán 大和八年匠人南策州裴氏戲筆, thường đọc là “Thái Hòa bát niên, Nam Sách châu tượng nhân Bùi Thị Hý bút”: năm 1450, thợ Bùi Thị Hý ở châu Nam Sách vẽ. Phía trên là băng cánh sen có hoa bên trong."
+          },
+          "anchor": [
+            0,
+            0.37,
+            -1
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Hoa văn trên gốm Chu Đậu có màu gì?",
+          "options": [
+            "Xanh lam",
+            "Nâu",
+            "Đỏ",
+            "Vàng"
+          ],
+          "correctIndex": 0,
+          "explanation": "Gốm Chu Đậu vẽ màu xanh lam.",
+          "ages": "All"
+        },
+        {
+          "question": "Ngày xưa gốm Chu Đậu được chở đi bán bằng gì?",
+          "options": [
+            "Máy bay",
+            "Thuyền",
+            "Tàu hỏa",
+            "Xe máy"
+          ],
+          "correctIndex": 1,
+          "explanation": "Gốm Chu Đậu được chở bằng thuyền đi bán ở nhiều nước.",
+          "ages": "Child,Student"
+        },
+        {
+          "question": "Trước năm 2025, làng gốm Chu Đậu thuộc tỉnh nào?",
+          "options": [
+            "Hải Dương",
+            "Quảng Nam",
+            "Bình Dương",
+            "Lào Cai"
+          ],
+          "correctIndex": 0,
+          "explanation": "Chu Đậu trước thuộc tỉnh Hải Dương, nay thuộc thành phố Hải Phòng.",
+          "ages": "All"
+        },
+        {
+          "question": "Chiếc bình Chu Đậu ghi năm 1450 hiện ở bảo tàng nào?",
+          "options": [
+            "Bảo tàng Louvre",
+            "Bảo tàng Topkapı",
+            "Bảo tàng Anh",
+            "Bảo tàng Hà Nội"
+          ],
+          "correctIndex": 1,
+          "explanation": "Chiếc bình đang ở Bảo tàng Topkapı (Istanbul).",
+          "ages": "Student,Adult"
+        },
+        {
+          "question": "Người thợ ký tên trên chiếc bình Chu Đậu ở Topkapı là ai?",
+          "options": [
+            "Bùi Thị Hý",
+            "Nguyễn Trãi",
+            "Lê Lợi",
+            "Trần Hưng Đạo"
+          ],
+          "correctIndex": 0,
+          "explanation": "Dòng chữ ghi “Nam Sách châu tượng nhân Bùi Thị Hý bút”.",
+          "ages": "Adult"
+        }
+      ],
+      "yearFrom": 1400,
+      "yearTo": 1600
+    },
+    {
+      "id": "ceramic_battrang_teapot",
+      "displayName": "Ấm gốm Bát Tràng",
+      "zone": "Ceramics",
+      "order": 8,
+      "isCore": true,
+      "targetName": "B04_AmGomBatTrang",
+      "period": "Thế kỷ XVI–XIX (làng gốm có từ khoảng thế kỷ XIV–XV)",
+      "origin": "Làng gốm Bát Tràng (Gia Lâm, Hà Nội), bên bờ sông Hồng, một trong những làng gốm cổ và nổi tiếng nhất Việt Nam, vẫn hoạt động đến ngày nay.",
+      "description": {
+        "child": "Đây là mô hình một chiếc ấm men lam kiểu làng gốm Bát Tràng ở Hà Nội. Ông bà ta dùng ấm này để pha trà mời khách. Làng Bát Tràng đã làm gốm mấy trăm năm rồi, đến bây giờ em vẫn có thể đến đó tự tay nặn gốm đấy!",
+        "student": "Bát Tràng là làng gốm nổi tiếng bên bờ sông Hồng (Gia Lâm, Hà Nội), có lịch sử hàng trăm năm. Gốm Bát Tràng làm từ đất sét trắng, có nhiều loại men: men lam, men rạn, men nâu, men trắng. Ấm trà là đồ dùng quen thuộc trong mỗi gia đình người Việt, gắn với phong tục mời trà khi có khách. Mô hình trong ứng dụng là ấm men lam minh họa cho dòng gốm Bát Tràng, không phải bản sao của một hiện vật cụ thể trong bảo tàng.",
+        "adult": "Làng gốm Bát Tràng hình thành khoảng thế kỷ XIV–XV, khi thợ gốm từ nhiều nơi về định cư bên sông Hồng, gần kinh thành Thăng Long, thuận tiện lấy đất và chở hàng bằng đường thủy. Gốm Bát Tràng nổi tiếng với men lam, men rạn cổ, men nâu và đồ thờ có ghi niên đại, tên người đặt hàng. Ấm trà Bát Tràng gắn với văn hóa thưởng trà của người Việt. Khác với nhiều dòng gốm cổ đã thất truyền, Bát Tràng vẫn sản xuất liên tục đến nay và là điểm du lịch làng nghề nổi tiếng. Lưu ý: mô hình là ấm men lam minh họa cho dòng gốm này (dáng ấm và hoa văn hoa lá vẽ lam thường gặp), không sao chép một hiện vật cụ thể có niên đại."
+      },
+      "clue": {
+        "child": "Hãy tìm chiếc ấm dùng để pha trà mời khách!",
+        "student": "Hiện vật này đến từ một làng gốm ở Hà Nội vẫn còn làm gốm đến tận bây giờ.",
+        "adult": "Tìm đồ dùng thưởng trà của làng gốm bên sông Hồng hình thành khoảng thế kỷ XIV–XV."
+      },
+      "hotspots": [
+        {
+          "id": "spout",
+          "title": "Vòi ấm",
+          "localPosition": {
+            "x": 0.11,
+            "y": 0.08,
+            "z": 0.0
+          },
+          "description": {
+            "child": "Vòi ấm để rót trà ra chén.",
+            "student": "Vòi ấm được nặn riêng rồi gắn vào thân.",
+            "adult": "Vòi và quai được tạo hình riêng rồi gắn vào thân trước khi phủ men và nung."
+          }
+        },
+        {
+          "id": "lid",
+          "title": "Nắp ấm",
+          "localPosition": {
+            "x": 0.0,
+            "y": 0.14,
+            "z": 0.0
+          },
+          "description": {
+            "child": "Nắp ấm có núm để cầm.",
+            "student": "Nắp đậy giữ cho trà nóng lâu.",
+            "adult": "Nắp có núm cầm, được nung cùng thân để men khớp màu."
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Chiếc ấm này dùng để làm gì?",
+          "options": [
+            "Pha trà",
+            "Nấu cơm",
+            "Trồng cây",
+            "Đựng bút"
+          ],
+          "correctIndex": 0,
+          "explanation": "Ấm dùng để pha trà mời khách.",
+          "ages": "All"
+        },
+        {
+          "question": "Làng gốm Bát Tràng ở đâu?",
+          "options": [
+            "Hà Nội",
+            "Huế",
+            "Đà Lạt",
+            "Cần Thơ"
+          ],
+          "correctIndex": 0,
+          "explanation": "Bát Tràng thuộc Gia Lâm, Hà Nội.",
+          "ages": "All"
+        },
+        {
+          "question": "Làng Bát Tràng nằm bên bờ con sông nào?",
+          "options": [
+            "Sông Hồng",
+            "Sông Hương",
+            "Sông Sài Gòn",
+            "Sông Đà"
+          ],
+          "correctIndex": 0,
+          "explanation": "Bát Tràng nằm bên bờ sông Hồng.",
+          "ages": "Student,Adult"
+        },
+        {
+          "question": "Điều gì đặc biệt ở làng gốm Bát Tràng so với nhiều dòng gốm cổ khác?",
+          "options": [
+            "Đã thất truyền",
+            "Vẫn làm gốm đến ngày nay",
+            "Chỉ làm đồ đồng",
+            "Chỉ làm gạch"
+          ],
+          "correctIndex": 1,
+          "explanation": "Bát Tràng vẫn sản xuất liên tục đến nay.",
+          "ages": "Student,Adult"
+        },
+        {
+          "question": "Làng gốm Bát Tràng hình thành khoảng thời gian nào?",
+          "options": [
+            "Thế kỷ XIV–XV",
+            "Thế kỷ XX",
+            "Trước Công nguyên",
+            "Năm 2000"
+          ],
+          "correctIndex": 0,
+          "explanation": "Làng hình thành khoảng thế kỷ XIV–XV.",
+          "ages": "Adult"
+        }
+      ],
+      "yearFrom": 1500,
+      "yearTo": 1900
+    },
+    {
+      "id": "dongson_lamp_kneeling",
+      "displayName": "Đèn đồng hình người quỳ",
+      "zone": "DongSon",
+      "order": 9,
+      "isCore": false,
+      "targetName": "A05_DenDongNguoiQuy",
+      "period": "Văn hóa Đông Sơn, khoảng 2.000 năm trước",
+      "origin": "Tìm thấy năm 1935 trong mộ cổ ở Lạch Trường (Hoằng Hóa, Thanh Hóa). Bản gốc lưu tại Bảo tàng Lịch sử Quốc gia; Bảo vật quốc gia đợt 1 (2012). Mô hình 3D trong app do nhóm dựng theo hiện vật trưng bày tại Bảo tàng Mỹ thuật Việt Nam.",
+      "yearFrom": -200,
+      "yearTo": 200,
+      "tapAction": "lamp",
+      "lightAnchors": [
+        0,
+        0.62,
+        -0.9,
+        -0.92,
+        1.0,
+        0,
+        0.92,
+        1.0,
+        0,
+        0,
+        1.0,
+        0.98
+      ],
+      "description": {
+        "child": "Đây là cây đèn bằng đồng có hình một người đang quỳ. Người ấy nâng một đĩa đèn bằng hai tay, trên vai và sau lưng còn có những cành cong đỡ thêm đĩa đèn. Em hãy chạm vào đèn để thắp sáng các ngọn lửa nhé!",
+        "student": "Cây đèn đồng hình người quỳ thuộc văn hóa Đông Sơn, tìm thấy năm 1935 ở Lạch Trường (Thanh Hóa). Người đàn ông cởi trần, đóng khố, quỳ và nâng đĩa đèn bằng hai tay; ba cành cong hình chữ S trên hai vai và sau lưng đỡ thêm ba đĩa nữa, nên đèn thắp được 4 ngọn lửa cùng lúc. Trên đùi và lưng còn có các tượng người nhỏ.",
+        "adult": "Cây đèn đồng hình người quỳ (Lạch Trường, Hoằng Hóa, Thanh Hóa; khai quật năm 1935) là tác phẩm đúc đồng tiêu biểu của văn hóa Đông Sơn, được công nhận Bảo vật quốc gia đợt đầu tiên năm 2012. Tượng người quỳ dâng đĩa đèn, cùng ba cành chữ S đỡ ba đĩa khác, tạo thành bố cục cân đối với bốn ngọn lửa. Những tượng nhỏ đang quỳ, thổi khèn trên thân cho thấy trình độ đúc đồng và óc thẩm mỹ của cư dân Việt cổ."
+      },
+      "clue": {
+        "child": "Tìm cây đèn có hình một người đang quỳ.",
+        "student": "Hiện vật bằng đồng này thắp được 4 ngọn lửa cùng lúc.",
+        "adult": "Tìm bảo vật quốc gia tìm thấy ở Lạch Trường năm 1935."
+      },
+      "hotspots": [
+        {
+          "id": "main_dish",
+          "title": "Đĩa đèn trên hai tay",
+          "localPosition": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "anchor": [
+            0,
+            0.5,
+            -1
+          ],
+          "description": {
+            "child": "Người quỳ nâng đĩa đèn bằng hai tay.",
+            "student": "Đĩa đèn chính được nâng bằng hai tay phía trước ngực.",
+            "adult": "Đĩa đèn chính đặt trên hai bàn tay, tư thế quỳ dâng trang trọng."
+          }
+        },
+        {
+          "id": "branches",
+          "title": "Cành cong chữ S",
+          "localPosition": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "anchor": [
+            -1,
+            0.72,
+            0
+          ],
+          "description": {
+            "child": "Những cành cong như sừng hươu, mỗi cành đỡ một đĩa đèn.",
+            "student": "Ba cành chữ S (hai vai, một sau lưng) mỗi cành đỡ một đĩa đèn, nên đèn có 4 ngọn lửa.",
+            "adult": "Ba cành chữ S gắn ở hai vai và lưng, mỗi cành đỡ một đĩa: tổng cộng 4 đĩa đèn."
+          }
+        },
+        {
+          "id": "figure",
+          "title": "Người quỳ",
+          "localPosition": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "anchor": [
+            0,
+            0.25,
+            -1
+          ],
+          "description": {
+            "child": "Người đàn ông đang quỳ, mặc khố.",
+            "student": "Người đàn ông cởi trần, đóng khố, quỳ trong tư thế dâng đèn.",
+            "adult": "Tượng người cởi trần, đóng khố, quỳ dâng đèn; trên đùi và lưng có các tượng nhỏ đang quỳ, thổi khèn."
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Cây đèn có hình gì?",
+          "options": [
+            "Người đang quỳ",
+            "Con voi",
+            "Con chim",
+            "Ngôi nhà"
+          ],
+          "correctIndex": 0,
+          "explanation": "Đèn có hình một người đàn ông đang quỳ nâng đĩa đèn.",
+          "ages": "All"
+        },
+        {
+          "question": "Cây đèn thắp được mấy ngọn lửa cùng lúc?",
+          "options": [
+            "1",
+            "2",
+            "4",
+            "8"
+          ],
+          "correctIndex": 2,
+          "explanation": "Một đĩa trên hai tay và ba đĩa trên ba cành chữ S: tổng cộng 4.",
+          "ages": "All"
+        },
+        {
+          "question": "Đèn được làm bằng chất liệu gì?",
+          "options": [
+            "Gỗ",
+            "Đồng",
+            "Gốm",
+            "Đá"
+          ],
+          "correctIndex": 1,
+          "explanation": "Cây đèn được đúc bằng đồng.",
+          "ages": "All"
+        },
+        {
+          "question": "Đèn được tìm thấy ở đâu?",
+          "options": [
+            "Lạch Trường (Thanh Hóa)",
+            "Đồ Sơn (Hải Phòng)",
+            "Sa Huỳnh (Quảng Ngãi)",
+            "Bát Tràng (Hà Nội)"
+          ],
+          "correctIndex": 0,
+          "explanation": "Đèn tìm thấy năm 1935 trong mộ cổ ở Lạch Trường.",
+          "ages": "Student,Adult"
+        },
+        {
+          "question": "Đèn được công nhận Bảo vật quốc gia năm nào?",
+          "options": [
+            "2000",
+            "2012",
+            "2018",
+            "2023"
+          ],
+          "correctIndex": 1,
+          "explanation": "Đèn là Bảo vật quốc gia đợt 1, năm 2012.",
+          "ages": "Adult"
+        }
+      ]
+    },
+    {
+      "id": "dongson_piggyback",
+      "displayName": "Tượng hai người cõng nhau thổi khèn",
+      "zone": "DongSon",
+      "order": 10,
+      "isCore": false,
+      "targetName": "A06_NguoiCongNhau",
+      "period": "Văn hóa Đông Sơn, khoảng 2.500–2.000 năm trước",
+      "origin": "Do nhà khảo cổ L. Pajot tìm thấy ở Thanh Hóa. Tượng đồng cao 8,5 cm. Bản gốc lưu tại Bảo tàng Lịch sử Quốc gia; Bảo vật quốc gia đợt 1 (2012). Mô hình 3D trong app do nhóm dựng theo hiện vật trưng bày tại Bảo tàng Mỹ thuật Việt Nam.",
+      "yearFrom": -500,
+      "yearTo": 0,
+      "description": {
+        "child": "Bức tượng đồng nhỏ xíu, chỉ cao bằng bàn tay em: một người cõng bạn trên lưng, còn người ngồi trên lưng đang thổi khèn. Hai người như đang nhảy múa trong ngày hội.",
+        "student": "Tượng hai người cõng nhau thổi khèn thuộc văn hóa Đông Sơn, cao 8,5 cm, đúc liền một khối bằng đồng. Người ở dưới cõng người ở trên; người ở trên thổi khèn. Cả hai búi tóc, đeo khuyên tai to. Tượng cho thấy âm nhạc và múa hát rất quen thuộc với người Việt cổ.",
+        "adult": "Tượng đồng hai người cõng nhau thổi khèn (cao 8,5 cm), văn hóa Đông Sơn, do L. Pajot tìm thấy ở Thanh Hóa, là Bảo vật quốc gia đợt 1 (2012). Tượng đúc liền khối bằng khuôn; vạt khố dài chạm đất tạo thành điểm tựa thứ ba giúp tượng đứng vững. Đề tài cõng nhau vừa thổi khèn vừa múa gợi sinh hoạt lễ hội của cư dân Đông Sơn."
+      },
+      "clue": {
+        "child": "Tìm bức tượng hai người, một người cõng bạn.",
+        "student": "Tượng đồng nhỏ này có người đang thổi khèn.",
+        "adult": "Tìm bảo vật quốc gia cao chỉ 8,5 cm về đề tài âm nhạc."
+      },
+      "hotspots": [
+        {
+          "id": "khen",
+          "title": "Cây khèn",
+          "localPosition": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "anchor": [
+            0,
+            0.82,
+            -1
+          ],
+          "description": {
+            "child": "Người ngồi trên lưng đang thổi khèn.",
+            "student": "Người ở trên ngậm khèn, một tay ôm bạn, một tay đỡ khèn.",
+            "adult": "Cây khèn là nhạc cụ quen thuộc trong lễ hội Đông Sơn; người ngồi trên vừa giữ thăng bằng vừa thổi."
+          }
+        },
+        {
+          "id": "loincloth",
+          "title": "Vạt khố dài",
+          "localPosition": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "anchor": [
+            0,
+            0.12,
+            1
+          ],
+          "description": {
+            "child": "Tấm khố dài chạm đất giúp tượng đứng vững.",
+            "student": "Vạt khố dài chạm đất làm thành \"chân thứ ba\" giúp tượng không đổ.",
+            "adult": "Vạt khố chạm đất đóng vai trò điểm tựa thứ ba: một chi tiết vừa đẹp vừa giải quyết bài toán đứng vững."
+          }
+        },
+        {
+          "id": "hair",
+          "title": "Búi tóc và khuyên tai",
+          "localPosition": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "anchor": [
+            0,
+            1,
+            0
+          ],
+          "description": {
+            "child": "Hai người búi tóc tròn và đeo khuyên tai to.",
+            "student": "Cả hai búi tóc tròn, đeo khuyên tai lớn, cách làm đẹp của người Việt cổ.",
+            "adult": "Kiểu búi tóc và khuyên tai lớn giúp ta biết thêm về trang phục, trang sức thời Đông Sơn."
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Người ngồi trên lưng đang chơi nhạc cụ gì?",
+          "options": [
+            "Trống",
+            "Khèn",
+            "Đàn bầu",
+            "Sáo trúc"
+          ],
+          "correctIndex": 1,
+          "explanation": "Người ngồi trên lưng đang thổi khèn.",
+          "ages": "All"
+        },
+        {
+          "question": "Bức tượng cao khoảng bao nhiêu?",
+          "options": [
+            "8,5 cm",
+            "85 cm",
+            "1,5 m",
+            "3 m"
+          ],
+          "correctIndex": 0,
+          "explanation": "Tượng chỉ cao 8,5 cm, vừa lòng bàn tay.",
+          "ages": "All"
+        },
+        {
+          "question": "Bộ phận nào giúp tượng đứng vững?",
+          "options": [
+            "Vạt khố dài chạm đất",
+            "Cây khèn",
+            "Búi tóc",
+            "Khuyên tai"
+          ],
+          "correctIndex": 0,
+          "explanation": "Vạt khố dài chạm đất làm thành chân thứ ba.",
+          "ages": "Student,Adult"
+        },
+        {
+          "question": "Tượng thuộc nền văn hóa nào?",
+          "options": [
+            "Sa Huỳnh",
+            "Đông Sơn",
+            "Óc Eo",
+            "Chăm Pa"
+          ],
+          "correctIndex": 1,
+          "explanation": "Đây là tượng đồng của văn hóa Đông Sơn.",
+          "ages": "Student,Adult"
+        }
+      ]
+    },
+    {
+      "id": "sahuynh_earring",
+      "displayName": "Khuyên tai hai đầu thú",
+      "zone": "DongSon",
+      "order": 11,
+      "isCore": false,
+      "targetName": "A07_KhuyenTaiSaHuynh",
+      "period": "Văn hóa Sa Huỳnh, khoảng 2.500–2.000 năm trước",
+      "origin": "Loại khuyên tai tiêu biểu của văn hóa Sa Huỳnh (miền Trung và Nam Trung Bộ), tìm thấy ở nhiều di chỉ như Sa Huỳnh (Quảng Ngãi), Giồng Cá Vồ (TP. Hồ Chí Minh). Mô hình 3D trong app do nhóm dựng theo hiện vật trưng bày tại Bảo tàng Mỹ thuật Việt Nam.",
+      "yearFrom": -500,
+      "yearTo": 0,
+      "description": {
+        "child": "Đây là chiếc khuyên tai bằng ngọc của người xưa ở miền Trung. Hai đầu khuyên tai là hai đầu con thú quay ra hai phía. Chiếc khuyên chỉ to bằng đốt ngón tay thôi!",
+        "student": "Khuyên tai hai đầu thú là đồ trang sức tiêu biểu của văn hóa Sa Huỳnh, cùng thời với văn hóa Đông Sơn ở miền Bắc. Khuyên làm bằng ngọc (nephrite) hoặc thủy tinh, mài rất công phu. Loại khuyên này còn được tìm thấy ở Philippines, Đài Loan, Thái Lan, cho thấy người Sa Huỳnh buôn bán, giao lưu với nhiều vùng.",
+        "adult": "Khuyên tai hai đầu thú là loại hình trang sức đặc trưng của văn hóa Sa Huỳnh (khoảng 2.500–2.000 năm trước), chế tác chủ yếu từ ngọc nephrite và thủy tinh. Hàng trăm chiếc đã được tìm thấy ở Việt Nam; khuyên cùng kiểu cũng có ở Philippines, Đài Loan, Thái Lan, là bằng chứng về mạng lưới trao đổi trong khu vực. Nguồn ngọc nguyên liệu (có giả thuyết từ Đài Loan) vẫn đang được nghiên cứu."
+      },
+      "clue": {
+        "child": "Tìm chiếc khuyên tai có hai đầu con thú.",
+        "student": "Hiện vật trang sức này của văn hóa Sa Huỳnh.",
+        "adult": "Tìm loại trang sức cho thấy người Sa Huỳnh giao lưu khắp Đông Nam Á."
+      },
+      "hotspots": [
+        {
+          "id": "heads",
+          "title": "Hai đầu thú",
+          "localPosition": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "anchor": [
+            1,
+            0.6,
+            0
+          ],
+          "description": {
+            "child": "Hai đầu con thú quay ra hai phía.",
+            "student": "Hai đầu thú quay ra hai phía là kiểu khuyên đặc trưng nhất của Sa Huỳnh.",
+            "adult": "Hai đầu thú đối xứng quay ra hai phía; các nguồn chính thống gọi chung là \"thú hai đầu\", chưa xác định loài."
+          }
+        },
+        {
+          "id": "jade",
+          "title": "Mặt ngọc mài bóng",
+          "localPosition": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "anchor": [
+            0,
+            1,
+            0
+          ],
+          "description": {
+            "child": "Ngọc được mài nhẵn bóng.",
+            "student": "Người xưa mài ngọc rất cứng chỉ bằng dụng cụ thô sơ.",
+            "adult": "Ngọc nephrite rất cứng; việc mài, khoan bằng công cụ thô sơ đòi hỏi kỹ thuật và thời gian lớn."
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Khuyên tai có mấy đầu thú?",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "correctIndex": 1,
+          "explanation": "Khuyên tai có hai đầu thú quay ra hai phía.",
+          "ages": "All"
+        },
+        {
+          "question": "Khuyên tai thuộc nền văn hóa nào?",
+          "options": [
+            "Đông Sơn",
+            "Sa Huỳnh",
+            "Óc Eo",
+            "Hòa Bình"
+          ],
+          "correctIndex": 1,
+          "explanation": "Đây là trang sức tiêu biểu của văn hóa Sa Huỳnh.",
+          "ages": "All"
+        },
+        {
+          "question": "Khuyên tai được làm bằng gì?",
+          "options": [
+            "Ngọc hoặc thủy tinh",
+            "Gỗ",
+            "Đồng",
+            "Giấy"
+          ],
+          "correctIndex": 0,
+          "explanation": "Khuyên làm bằng ngọc nephrite hoặc thủy tinh.",
+          "ages": "Student,Adult"
+        },
+        {
+          "question": "Văn hóa Sa Huỳnh phát triển ở vùng nào?",
+          "options": [
+            "Miền núi phía Bắc",
+            "Đồng bằng sông Hồng",
+            "Miền Trung và Nam Trung Bộ",
+            "Tây Nguyên"
+          ],
+          "correctIndex": 2,
+          "explanation": "Văn hóa Sa Huỳnh phân bố ở duyên hải miền Trung và Nam Trung Bộ.",
+          "ages": "Student,Adult"
+        },
+        {
+          "question": "Khuyên tai cùng kiểu còn được tìm thấy ở đâu?",
+          "options": [
+            "Chỉ ở Việt Nam",
+            "Philippines, Đài Loan, Thái Lan",
+            "Châu Âu",
+            "Châu Phi"
+          ],
+          "correctIndex": 1,
+          "explanation": "Khuyên cùng kiểu có ở nhiều nước Đông Nam Á, cho thấy có giao lưu buôn bán.",
+          "ages": "Adult"
+        }
+      ]
+    },
+    {
+      "id": "ceramic_tran_tower",
+      "displayName": "Tháp gốm men",
+      "zone": "Ceramics",
+      "order": 12,
+      "isCore": false,
+      "targetName": "B05_ThapGomMen",
+      "period": "Mỹ thuật Lý – Trần (thế kỷ XI–XIV)",
+      "origin": "Trưng bày ở khu mỹ thuật Lý – Trần, Bảo tàng Mỹ thuật Việt Nam. Tháp gốm là đồ thờ đặt trong chùa. Mô hình 3D trong app do nhóm dựng theo hiện vật trưng bày tại Bảo tàng Mỹ thuật Việt Nam.",
+      "yearFrom": 1009,
+      "yearTo": 1400,
+      "description": {
+        "child": "Đây là một ngôi tháp nhỏ được nặn bằng đất sét rồi đem nung, phủ men nhiều màu. Ngày xưa tháp gốm được đặt trong chùa để thờ.",
+        "student": "Tháp gốm men là đồ thờ trong chùa thời Lý – Trần. Thợ gốm nặn từng tầng tháp bằng đất, đắp nổi và khắc hoa văn rồi phủ men ngọc, men trắng, men nâu. Tháp gốm lớn và nguyên vẹn nhất còn lại là tháp chùa Trò (Vĩnh Phúc), Bảo vật quốc gia năm 2018.",
+        "adult": "Tháp gốm men là loại đồ thờ Phật giáo tiêu biểu của mỹ thuật Lý – Trần, làm từ đất nung, kết hợp đắp nổi và khắc chìm, phủ các màu men đặc trưng thời kỳ này: men ngọc, men trắng, men nâu. Hoa văn thường gặp là sen, cúc, lá đề, rồng, mây. Cùng loại hình, tháp gốm chùa Trò (thế kỷ XIV) là Bảo vật quốc gia đợt 7 (2018)."
+      },
+      "clue": {
+        "child": "Tìm ngôi tháp nhỏ nhiều tầng làm bằng gốm.",
+        "student": "Hiện vật này là đồ thờ trong chùa, làm bằng đất nung tráng men.",
+        "adult": "Tìm loại đồ thờ Phật giáo bằng gốm men của thời Lý – Trần."
+      },
+      "hotspots": [
+        {
+          "id": "roofs",
+          "title": "Các tầng mái",
+          "localPosition": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "anchor": [
+            0.9,
+            0.78,
+            -0.9
+          ],
+          "description": {
+            "child": "Tháp có nhiều tầng mái chồng lên nhau.",
+            "student": "Các tầng tháp vuông thu nhỏ dần lên trên, mỗi tầng có mái gốm.",
+            "adult": "Các tầng tháp vuông xếp chồng, mái có hàng lá đề, mô phỏng kiến trúc tháp chùa bằng gỗ, gạch."
+          }
+        },
+        {
+          "id": "doors",
+          "title": "Cửa và khám thờ",
+          "localPosition": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "anchor": [
+            0,
+            0.4,
+            -1
+          ],
+          "description": {
+            "child": "Những ô cửa nhỏ trên thân tháp.",
+            "student": "Các ô cửa, khám nhỏ được đắp nổi trên thân tháp.",
+            "adult": "Thân tháp đắp nổi các ô cửa, khám thờ và hoa văn, kết hợp khắc chìm."
+          }
+        },
+        {
+          "id": "glaze",
+          "title": "Ba màu men",
+          "localPosition": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "anchor": [
+            0,
+            0.05,
+            -1
+          ],
+          "description": {
+            "child": "Tháp có màu xanh, trắng và nâu.",
+            "student": "Men ngọc (xanh), men trắng và men nâu là ba màu men đặc trưng Lý – Trần.",
+            "adult": "Phần đế phủ men xanh, thân phối men trắng và nâu: bảng màu tiêu biểu của gốm Lý – Trần."
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Tháp này được làm bằng gì?",
+          "options": [
+            "Đá",
+            "Gỗ",
+            "Đất nung tráng men",
+            "Đồng"
+          ],
+          "correctIndex": 2,
+          "explanation": "Tháp làm bằng đất nung rồi phủ men.",
+          "ages": "All"
+        },
+        {
+          "question": "Tháp gốm thường được đặt ở đâu?",
+          "options": [
+            "Trong chùa",
+            "Ngoài chợ",
+            "Trên thuyền",
+            "Trong bếp"
+          ],
+          "correctIndex": 0,
+          "explanation": "Tháp gốm là đồ thờ đặt trong chùa.",
+          "ages": "All"
+        },
+        {
+          "question": "Ba màu men đặc trưng thời Lý – Trần là gì?",
+          "options": [
+            "Ngọc, trắng, nâu",
+            "Đỏ, vàng, tím",
+            "Lam, đỏ, đen",
+            "Vàng, bạc, đồng"
+          ],
+          "correctIndex": 0,
+          "explanation": "Men ngọc, men trắng và men nâu.",
+          "ages": "Student,Adult"
+        },
+        {
+          "question": "Tháp gốm lớn và nguyên vẹn nhất còn lại là tháp nào?",
+          "options": [
+            "Tháp chùa Trò",
+            "Tháp Rùa",
+            "Tháp Bình Sơn",
+            "Tháp Phổ Minh"
+          ],
+          "correctIndex": 0,
+          "explanation": "Tháp gốm chùa Trò (Vĩnh Phúc), Bảo vật quốc gia năm 2018.",
+          "ages": "Adult"
+        }
+      ]
+    },
+    {
+      "id": "sculpture_lion_batam",
+      "displayName": "Sư tử đá chùa Bà Tấm",
+      "zone": "Sculpture",
+      "order": 13,
+      "isCore": false,
+      "targetName": "C01_SuTuBaTam",
+      "period": "Thời Lý, khoảng năm 1115",
+      "origin": "Chùa Bà Tấm (Linh Nhân Tư Phúc tự), xã Dương Xá, huyện Gia Lâm, Hà Nội (địa danh cũ). Đá, 140 × 70 × 103 cm (theo bảng tên). Đôi sư tử gốc vẫn ở chùa; Bảo vật quốc gia đợt 8 (2020). Mô hình 3D trong app do nhóm dựng theo hiện vật trưng bày tại Bảo tàng Mỹ thuật Việt Nam.",
+      "yearFrom": 1115,
+      "yearTo": 1115,
+      "description": {
+        "child": "Chú sư tử bằng đá này đã hơn 900 tuổi! Chú cùng một bạn sư tử nữa đỡ bàn thờ Phật trong chùa Bà Tấm ở Hà Nội. Em nhìn xem: chú có hàm răng to và lông mày cong cong.",
+        "student": "Đôi sư tử đá chùa Bà Tấm (Gia Lâm, Hà Nội) được tạc thời Lý, khi chùa được hoàn thành khoảng năm 1115 do Nguyên phi Ỷ Lan khởi dựng. Sư tử được tạc từ khối đá nguyên, dùng để đỡ bệ thờ Phật. Khuôn mặt có cung mày, mũi cuộn, hai hàng răng; đây là kiệt tác điêu khắc đá thời Lý.",
+        "adult": "Đôi sư tử đá chùa Bà Tấm (Linh Nhân Tư Phúc tự, Gia Lâm), thời Lý, gắn với quần thể chùa do Linh Nhân Hoàng thái hậu Ỷ Lan khởi dựng, khánh thành khoảng năm 1115. Tượng tạc từ đá nguyên khối, kết hợp tượng tròn và chạm nổi, làm nhiệm vụ đỡ bệ thờ ở điện Tam Bảo. Đôi sư tử được công nhận Bảo vật quốc gia đợt 8 (2020); bản gốc vẫn ở chùa."
+      },
+      "clue": {
+        "child": "Tìm chú sư tử bằng đá có hàm răng to.",
+        "student": "Hiện vật bằng đá này từng đỡ bàn thờ Phật thời Lý.",
+        "adult": "Tìm bảo vật quốc gia thời Lý gắn với Nguyên phi Ỷ Lan."
+      },
+      "hotspots": [
+        {
+          "id": "face",
+          "title": "Khuôn mặt sư tử",
+          "localPosition": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "anchor": [
+            0,
+            0.72,
+            -1
+          ],
+          "description": {
+            "child": "Đôi mắt to và lông mày cong cong.",
+            "student": "Hai cung mày lớn, mũi có các gờ cuộn, rất đặc trưng điêu khắc Lý.",
+            "adult": "Cung mày, gờ cuộn ở mũi được chạm sâu, tạo khối mạnh và hiền hòa, khác sư tử dữ tợn đời sau."
+          }
+        },
+        {
+          "id": "teeth",
+          "title": "Hai hàng răng",
+          "localPosition": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "anchor": [
+            0,
+            0.38,
+            -1
+          ],
+          "description": {
+            "child": "Sư tử há miệng, lộ hai hàng răng to.",
+            "student": "Miệng há với hai hàng răng không đều, tạo vẻ sinh động.",
+            "adult": "Hai hàng răng chạm không đều, miệng há: tạo hình sinh động, giàu tính trang trí."
+          }
+        },
+        {
+          "id": "back",
+          "title": "Lưng đỡ bệ thờ",
+          "localPosition": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "anchor": [
+            0,
+            1,
+            0
+          ],
+          "description": {
+            "child": "Chú sư tử dùng lưng để đỡ bàn thờ Phật.",
+            "student": "Phần trên phẳng là nơi đỡ bệ thờ Phật.",
+            "adult": "Mặt trên phẳng để kê bệ thờ: tượng vừa là tác phẩm nghệ thuật vừa là bộ phận kiến trúc nội thất chùa."
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Tượng sư tử này làm bằng gì?",
+          "options": [
+            "Gỗ",
+            "Đá",
+            "Đồng",
+            "Gốm"
+          ],
+          "correctIndex": 1,
+          "explanation": "Sư tử được tạc từ khối đá nguyên.",
+          "ages": "All"
+        },
+        {
+          "question": "Sư tử dùng để làm gì trong chùa?",
+          "options": [
+            "Đỡ bệ thờ Phật",
+            "Làm ghế ngồi",
+            "Đánh chuông",
+            "Đựng nước"
+          ],
+          "correctIndex": 0,
+          "explanation": "Đôi sư tử đỡ bệ thờ Phật.",
+          "ages": "All"
+        },
+        {
+          "question": "Sư tử chùa Bà Tấm thuộc triều đại nào?",
+          "options": [
+            "Nhà Lý",
+            "Nhà Trần",
+            "Nhà Lê",
+            "Nhà Nguyễn"
+          ],
+          "correctIndex": 0,
+          "explanation": "Tượng thuộc thời Lý, khoảng năm 1115.",
+          "ages": "Student,Adult"
+        },
+        {
+          "question": "Ai khởi dựng chùa Bà Tấm?",
+          "options": [
+            "Nguyên phi Ỷ Lan",
+            "Trần Hưng Đạo",
+            "Lý Thường Kiệt",
+            "Lê Lợi"
+          ],
+          "correctIndex": 0,
+          "explanation": "Chùa do Nguyên phi Ỷ Lan (Linh Nhân Hoàng thái hậu) khởi dựng.",
+          "ages": "Adult"
+        }
+      ]
+    },
+    {
+      "id": "sculpture_tiger_tranthudo",
+      "displayName": "Hổ đá lăng Trần Thủ Độ",
+      "zone": "Sculpture",
+      "order": 14,
+      "isCore": false,
+      "targetName": "C02_HoTranThuDo",
+      "period": "Thời Trần, năm 1264",
+      "origin": "Lăng Thái sư Trần Thủ Độ, xã Liên Hiệp, huyện Hưng Hà, Thái Bình (địa danh cũ). Đá, dài khoảng 1,43 m. Bản gốc lưu tại Bảo tàng Lịch sử Quốc gia. Mô hình 3D trong app do nhóm dựng theo hiện vật trưng bày tại Bảo tàng Mỹ thuật Việt Nam.",
+      "yearFrom": 1264,
+      "yearTo": 1264,
+      "description": {
+        "child": "Chú hổ đá này to gần bằng một con hổ thật và đã nằm canh lăng hơn 750 năm. Em xem chú đang ngẩng đầu, dỏng tai như nghe ngóng xung quanh!",
+        "student": "Tượng hổ đá đặt ở lăng Thái sư Trần Thủ Độ (Hưng Hà, Thái Bình), tạc năm 1264 thời Trần. Hổ dài khoảng 1,43 m, nằm trên bệ, đầu ngẩng, tai dựng, ngực nở, lưng cong, rất giống hổ thật. Hổ là linh vật canh giữ lăng mộ.",
+        "adult": "Tượng hổ đá lăng Trần Thủ Độ (1264) là tác phẩm điêu khắc đá tiêu biểu thời Trần: khối tượng gần kích thước thật (dài khoảng 1,43 m), hình khối khái quát mà sinh động. Theo Bảo tàng Lịch sử Quốc gia, đây là Bạch hổ, một trong bốn linh vật tứ phương, canh giữ phía tây của lăng. Trần Thủ Độ (1194–1264) là Thái sư, người có công lớn trong việc dựng nghiệp nhà Trần."
+      },
+      "clue": {
+        "child": "Tìm chú hổ bằng đá đang nằm canh gác.",
+        "student": "Hiện vật này canh lăng một vị Thái sư nhà Trần.",
+        "adult": "Tìm linh vật canh giữ phía tây lăng Trần Thủ Độ."
+      },
+      "hotspots": [
+        {
+          "id": "head",
+          "title": "Đầu ngẩng, tai dựng",
+          "localPosition": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "anchor": [
+            0.75,
+            0.6,
+            -0.55
+          ],
+          "description": {
+            "child": "Chú hổ ngẩng đầu, dỏng tai nghe ngóng.",
+            "student": "Đầu ngẩng, tai dựng như đang lắng nghe tiếng động xa.",
+            "adult": "Đầu ngẩng, tai dựng, miệng nhe nanh: thế tĩnh mà vẫn đầy uy lực."
+          }
+        },
+        {
+          "id": "body",
+          "title": "Ngực nở, lưng cong",
+          "localPosition": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "anchor": [
+            0,
+            1,
+            0
+          ],
+          "description": {
+            "child": "Thân hổ to khỏe như hổ thật.",
+            "student": "Ngực nở, lưng cong, chân mềm mại, tạo hình rất giống hổ thật.",
+            "adult": "Khối thân khái quát, đường cong lưng mềm: lối tạc tả thực đặc trưng của điêu khắc đá thời Trần."
+          }
+        },
+        {
+          "id": "tail",
+          "title": "Đuôi hổ",
+          "localPosition": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "anchor": [
+            -0.95,
+            0.35,
+            0.3
+          ],
+          "description": {
+            "child": "Đuôi hổ cuộn sát thân.",
+            "student": "Đuôi được tạc thành một khối dứt khoát.",
+            "adult": "Đuôi tạc khối góc cạnh, dứt khoát, ăn nhập với bệ đá."
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Tượng này là con vật gì?",
+          "options": [
+            "Con hổ",
+            "Con sư tử",
+            "Con voi",
+            "Con rồng"
+          ],
+          "correctIndex": 0,
+          "explanation": "Đây là tượng hổ đá.",
+          "ages": "All"
+        },
+        {
+          "question": "Hổ đá canh giữ lăng của ai?",
+          "options": [
+            "Trần Thủ Độ",
+            "Lý Thái Tổ",
+            "Lê Lợi",
+            "Quang Trung"
+          ],
+          "correctIndex": 0,
+          "explanation": "Hổ đặt ở lăng Thái sư Trần Thủ Độ.",
+          "ages": "All"
+        },
+        {
+          "question": "Hổ đá thuộc triều đại nào?",
+          "options": [
+            "Nhà Lý",
+            "Nhà Trần",
+            "Nhà Hồ",
+            "Nhà Nguyễn"
+          ],
+          "correctIndex": 1,
+          "explanation": "Tượng tạc năm 1264, thời Trần.",
+          "ages": "Student,Adult"
+        },
+        {
+          "question": "Hổ đá dài khoảng bao nhiêu?",
+          "options": [
+            "14 cm",
+            "1,43 m",
+            "5 m",
+            "10 m"
+          ],
+          "correctIndex": 1,
+          "explanation": "Hổ dài khoảng 1,43 m, gần bằng hổ thật.",
+          "ages": "Student,Adult"
+        },
+        {
+          "question": "Trong bốn linh vật tứ phương, Bạch hổ canh giữ phương nào?",
+          "options": [
+            "Đông",
+            "Tây",
+            "Nam",
+            "Bắc"
+          ],
+          "correctIndex": 1,
+          "explanation": "Bạch hổ giữ phương Tây.",
+          "ages": "Adult"
+        }
+      ]
+    },
+    {
+      "id": "sculpture_bell_dragon",
+      "displayName": "Chuông đồng quai rồng",
+      "zone": "Sculpture",
+      "order": 15,
+      "isCore": false,
+      "targetName": "C03_ChuongQuaiRong",
+      "period": "Mỹ thuật Lý – Trần",
+      "origin": "Trưng bày ở khu mỹ thuật Lý – Trần, Bảo tàng Mỹ thuật Việt Nam. Mô hình cao khoảng 1,27 m. Mô hình 3D trong app do nhóm dựng theo hiện vật trưng bày tại Bảo tàng Mỹ thuật Việt Nam.",
+      "yearFrom": 1009,
+      "yearTo": 1400,
+      "tapAction": "bell",
+      "description": {
+        "child": "Đây là chiếc chuông đồng thật to trong chùa. Trên đỉnh chuông có hai con rồng làm quai để treo. Em chạm vào chuông để nghe tiếng chuông ngân nhé!",
+        "student": "Chuông đồng là pháp khí trong chùa, đền. Quai chuông là hai con rồng (bồ lao) quay lưng vào nhau thành vòng cung để treo. Thân chuông chia thành các ô bằng gờ nổi; người ta đánh chuông vào các núm hình hoa sen. Chuông cổ nổi tiếng nhất thời Trần là chuông chùa Vân Bản (Hải Phòng), cao 1,27 m, Bảo vật quốc gia năm 2013.",
+        "adult": "Chuông đồng Việt Nam có quai hình đôi rồng (bồ lao) quay lưng vào nhau, thân trụ, vai vuông, miệng loe; gờ nổi chia thân thành các ô, trong ô thường khắc minh văn ghi năm đúc, người cúng tiền; núm gõ thường hình hoa sen. Chuông chùa Vân Bản (thế kỷ XIII, vớt được ở vùng biển Đồ Sơn năm 1958) cao 1,27 m, quai đôi rồng, 6 núm gõ hình sen, là Bảo vật quốc gia đợt 2 (2013)."
+      },
+      "clue": {
+        "child": "Tìm chiếc chuông có hai con rồng trên đỉnh.",
+        "student": "Hiện vật bằng đồng này được đánh trong chùa, quai hình rồng.",
+        "adult": "Tìm pháp khí bằng đồng có quai bồ lao và núm gõ hình sen."
+      },
+      "hotspots": [
+        {
+          "id": "dragons",
+          "title": "Quai đôi rồng",
+          "localPosition": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "anchor": [
+            0,
+            1,
+            0
+          ],
+          "description": {
+            "child": "Hai con rồng làm quai để treo chuông.",
+            "student": "Quai là hai con rồng (bồ lao) quay lưng vào nhau thành vòng cung.",
+            "adult": "Quai bồ lao: đôi rồng liền thân, đầu quay ra hai phía, miệng há, dùng để treo chuông."
+          }
+        },
+        {
+          "id": "panels",
+          "title": "Các ô trên thân",
+          "localPosition": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "anchor": [
+            0,
+            0.6,
+            -1
+          ],
+          "description": {
+            "child": "Thân chuông được chia thành nhiều ô.",
+            "student": "Gờ nổi chia thân chuông thành các ô; trong ô thường có chữ ghi năm đúc.",
+            "adult": "Gờ nổi chia ô; ô trên thường khắc minh văn ghi năm đúc, người cúng tiền, lý do đúc chuông."
+          }
+        },
+        {
+          "id": "knob",
+          "title": "Núm gõ hoa sen",
+          "localPosition": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "anchor": [
+            0.35,
+            0.3,
+            -1
+          ],
+          "description": {
+            "child": "Chỗ đánh chuông có hình bông sen.",
+            "student": "Người ta đánh chuông vào núm gõ hình hoa sen.",
+            "adult": "Núm gõ hình hoa sen nằm trên gờ ngang, là điểm đánh chuông."
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Quai chuông có hình con gì?",
+          "options": [
+            "Con rồng",
+            "Con cá",
+            "Con gà",
+            "Con rùa"
+          ],
+          "correctIndex": 0,
+          "explanation": "Quai chuông là đôi rồng (bồ lao).",
+          "ages": "All"
+        },
+        {
+          "question": "Chuông được làm bằng gì?",
+          "options": [
+            "Gỗ",
+            "Đồng",
+            "Đá",
+            "Gốm"
+          ],
+          "correctIndex": 1,
+          "explanation": "Chuông được đúc bằng đồng.",
+          "ages": "All"
+        },
+        {
+          "question": "Núm để đánh chuông có hình gì?",
+          "options": [
+            "Hoa sen",
+            "Ngôi sao",
+            "Mặt trời",
+            "Con chim"
+          ],
+          "correctIndex": 0,
+          "explanation": "Núm gõ thường có hình hoa sen.",
+          "ages": "Student,Adult"
+        },
+        {
+          "question": "Chữ khắc trên chuông thường ghi điều gì?",
+          "options": [
+            "Năm đúc và người cúng tiền",
+            "Giá bán chuông",
+            "Tên người đánh chuông",
+            "Lịch âm"
+          ],
+          "correctIndex": 0,
+          "explanation": "Minh văn ghi năm đúc, người cúng tiền và lý do đúc chuông.",
+          "ages": "Adult"
+        }
+      ]
+    }
+  ]
+}

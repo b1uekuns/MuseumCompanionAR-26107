@@ -1,0 +1,9 @@
+newmtl ly_celadon_in
+Kd 0.590 0.550 0.330
+map_Kd ../Textures/ceramic_ly_celadon_bowl_in_albedo.png
+norm ../Textures/ceramic_ly_celadon_bowl_in_normal.png
+
+newmtl ly_celadon_out
+Kd 0.590 0.550 0.330
+map_Kd ../Textures/ceramic_ly_celadon_bowl_out_albedo.png
+

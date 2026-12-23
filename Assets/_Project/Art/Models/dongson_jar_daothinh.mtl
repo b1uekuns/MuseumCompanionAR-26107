@@ -1,0 +1,10 @@
+newmtl jar_body
+Kd 0.400 0.430 0.360
+map_Kd ../Textures/dongson_jar_daothinh_body_albedo.png
+norm ../Textures/dongson_jar_daothinh_body_normal.png
+
+newmtl jar_lid
+Kd 0.400 0.430 0.360
+map_Kd ../Textures/dongson_jar_daothinh_lid_albedo.png
+norm ../Textures/dongson_jar_daothinh_lid_normal.png
+

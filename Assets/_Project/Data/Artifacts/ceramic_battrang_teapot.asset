@@ -1,0 +1,147 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 04c0ed8e44518d04aba5a6cd4cb11486, type: 3}
+  m_Name: ceramic_battrang_teapot
+  m_EditorClassIdentifier: Assembly-CSharp::MuseumCompanion.Core.ArtifactData
+  id: ceramic_battrang_teapot
+  displayName: "\u1EA4m g\u1ED1m B\xE1t Tr\xE0ng"
+  zone: 1
+  order: 8
+  isCore: 1
+  targetName: B04_AmGomBatTrang
+  period: "Th\u1EBF k\u1EF7 XVI\u2013XIX (l\xE0ng g\u1ED1m c\xF3 t\u1EEB kho\u1EA3ng
+    th\u1EBF k\u1EF7 XIV\u2013XV)"
+  origin: "L\xE0ng g\u1ED1m B\xE1t Tr\xE0ng (Gia L\xE2m, H\xE0 N\u1ED9i), b\xEAn
+    b\u1EDD s\xF4ng H\u1ED3ng, m\u1ED9t trong nh\u1EEFng l\xE0ng g\u1ED1m c\u1ED5
+    v\xE0 n\u1ED5i ti\u1EBFng nh\u1EA5t Vi\u1EC7t Nam, v\u1EABn ho\u1EA1t \u0111\u1ED9ng
+    \u0111\u1EBFn ng\xE0y nay."
+  description:
+    child: "\u0110\xE2y l\xE0 m\xF4 h\xECnh m\u1ED9t chi\u1EBFc \u1EA5m men lam ki\u1EC3u
+      l\xE0ng g\u1ED1m B\xE1t Tr\xE0ng \u1EDF H\xE0 N\u1ED9i. \xD4ng b\xE0 ta d\xF9ng
+      \u1EA5m n\xE0y \u0111\u1EC3 pha tr\xE0 m\u1EDDi kh\xE1ch. L\xE0ng B\xE1t Tr\xE0ng
+      \u0111\xE3 l\xE0m g\u1ED1m m\u1EA5y tr\u0103m n\u0103m r\u1ED3i, \u0111\u1EBFn
+      b\xE2y gi\u1EDD em v\u1EABn c\xF3 th\u1EC3 \u0111\u1EBFn \u0111\xF3 t\u1EF1
+      tay n\u1EB7n g\u1ED1m \u0111\u1EA5y!"
+    student: "B\xE1t Tr\xE0ng l\xE0 l\xE0ng g\u1ED1m n\u1ED5i ti\u1EBFng b\xEAn b\u1EDD
+      s\xF4ng H\u1ED3ng (Gia L\xE2m, H\xE0 N\u1ED9i), c\xF3 l\u1ECBch s\u1EED h\xE0ng
+      tr\u0103m n\u0103m. G\u1ED1m B\xE1t Tr\xE0ng l\xE0m t\u1EEB \u0111\u1EA5t s\xE9t
+      tr\u1EAFng, c\xF3 nhi\u1EC1u lo\u1EA1i men: men lam, men r\u1EA1n, men n\xE2u,
+      men tr\u1EAFng. \u1EA4m tr\xE0 l\xE0 \u0111\u1ED3 d\xF9ng quen thu\u1ED9c trong
+      m\u1ED7i gia \u0111\xECnh ng\u01B0\u1EDDi Vi\u1EC7t, g\u1EAFn v\u1EDBi phong
+      t\u1EE5c m\u1EDDi tr\xE0 khi c\xF3 kh\xE1ch. M\xF4 h\xECnh trong \u1EE9ng d\u1EE5ng
+      l\xE0 \u1EA5m men lam minh h\u1ECDa cho d\xF2ng g\u1ED1m B\xE1t Tr\xE0ng, kh\xF4ng
+      ph\u1EA3i b\u1EA3n sao c\u1EE7a m\u1ED9t hi\u1EC7n v\u1EADt c\u1EE5 th\u1EC3
+      trong b\u1EA3o t\xE0ng."
+    adult: "L\xE0ng g\u1ED1m B\xE1t Tr\xE0ng h\xECnh th\xE0nh kho\u1EA3ng th\u1EBF
+      k\u1EF7 XIV\u2013XV, khi th\u1EE3 g\u1ED1m t\u1EEB nhi\u1EC1u n\u01A1i v\u1EC1
+      \u0111\u1ECBnh c\u01B0 b\xEAn s\xF4ng H\u1ED3ng, g\u1EA7n kinh th\xE0nh Th\u0103ng
+      Long, thu\u1EADn ti\u1EC7n l\u1EA5y \u0111\u1EA5t v\xE0 ch\u1EDF h\xE0ng b\u1EB1ng
+      \u0111\u01B0\u1EDDng th\u1EE7y. G\u1ED1m B\xE1t Tr\xE0ng n\u1ED5i ti\u1EBFng
+      v\u1EDBi men lam, men r\u1EA1n c\u1ED5, men n\xE2u v\xE0 \u0111\u1ED3 th\u1EDD
+      c\xF3 ghi ni\xEAn \u0111\u1EA1i, t\xEAn ng\u01B0\u1EDDi \u0111\u1EB7t h\xE0ng.
+      \u1EA4m tr\xE0 B\xE1t Tr\xE0ng g\u1EAFn v\u1EDBi v\u0103n h\xF3a th\u01B0\u1EDFng
+      tr\xE0 c\u1EE7a ng\u01B0\u1EDDi Vi\u1EC7t. Kh\xE1c v\u1EDBi nhi\u1EC1u d\xF2ng
+      g\u1ED1m c\u1ED5 \u0111\xE3 th\u1EA5t truy\u1EC1n, B\xE1t Tr\xE0ng v\u1EABn
+      s\u1EA3n xu\u1EA5t li\xEAn t\u1EE5c \u0111\u1EBFn nay v\xE0 l\xE0 \u0111i\u1EC3m
+      du l\u1ECBch l\xE0ng ngh\u1EC1 n\u1ED5i ti\u1EBFng. L\u01B0u \xFD: m\xF4 h\xECnh
+      l\xE0 \u1EA5m men lam minh h\u1ECDa cho d\xF2ng g\u1ED1m n\xE0y (d\xE1ng \u1EA5m
+      v\xE0 hoa v\u0103n hoa l\xE1 v\u1EBD lam th\u01B0\u1EDDng g\u1EB7p), kh\xF4ng
+      sao ch\xE9p m\u1ED9t hi\u1EC7n v\u1EADt c\u1EE5 th\u1EC3 c\xF3 ni\xEAn \u0111\u1EA1i."
+  clue:
+    child: "H\xE3y t\xECm chi\u1EBFc \u1EA5m d\xF9ng \u0111\u1EC3 pha tr\xE0 m\u1EDDi
+      kh\xE1ch!"
+    student: "Hi\u1EC7n v\u1EADt n\xE0y \u0111\u1EBFn t\u1EEB m\u1ED9t l\xE0ng g\u1ED1m
+      \u1EDF H\xE0 N\u1ED9i v\u1EABn c\xF2n l\xE0m g\u1ED1m \u0111\u1EBFn t\u1EADn
+      b\xE2y gi\u1EDD."
+    adult: "T\xECm \u0111\u1ED3 d\xF9ng th\u01B0\u1EDFng tr\xE0 c\u1EE7a l\xE0ng
+      g\u1ED1m b\xEAn s\xF4ng H\u1ED3ng h\xECnh th\xE0nh kho\u1EA3ng th\u1EBF k\u1EF7
+      XIV\u2013XV."
+  modelPrefab: {fileID: 4025598965053999466, guid: 1e80ca5c9088f7e439ed1acaad5de042, type: 3}
+  thumbnail: {fileID: 21300000, guid: c35a398a6b8f94d43af69a910149a11f, type: 3}
+  narration:
+    child: {fileID: 8300000, guid: 28ba321e270370b4f97f31b9f50ef535, type: 3}
+    student: {fileID: 8300000, guid: f4f5f195ea82b1b44b4e6d1a38bef3a0, type: 3}
+    adult: {fileID: 8300000, guid: 4a05c5bddc826344aac91b236f8ab89d, type: 3}
+  yearFrom: 1500
+  yearTo: 1900
+  tapAction: 
+  lightAnchors: []
+  lightPoints: []
+  hotspots:
+  - id: spout
+    title: "V\xF2i \u1EA5m"
+    localPosition: {x: 0.11, y: 0.08, z: 0}
+    description:
+      child: "V\xF2i \u1EA5m \u0111\u1EC3 r\xF3t tr\xE0 ra ch\xE9n."
+      student: "V\xF2i \u1EA5m \u0111\u01B0\u1EE3c n\u1EB7n ri\xEAng r\u1ED3i g\u1EAFn
+        v\xE0o th\xE2n."
+      adult: "V\xF2i v\xE0 quai \u0111\u01B0\u1EE3c t\u1EA1o h\xECnh ri\xEAng r\u1ED3i
+        g\u1EAFn v\xE0o th\xE2n tr\u01B0\u1EDBc khi ph\u1EE7 men v\xE0 nung."
+    anchor: {x: NaN, y: NaN, z: NaN}
+  - id: lid
+    title: "N\u1EAFp \u1EA5m"
+    localPosition: {x: 0, y: 0.14, z: 0}
+    description:
+      child: "N\u1EAFp \u1EA5m c\xF3 n\xFAm \u0111\u1EC3 c\u1EA7m."
+      student: "N\u1EAFp \u0111\u1EADy gi\u1EEF cho tr\xE0 n\xF3ng l\xE2u."
+      adult: "N\u1EAFp c\xF3 n\xFAm c\u1EA7m, \u0111\u01B0\u1EE3c nung c\xF9ng th\xE2n
+        \u0111\u1EC3 men kh\u1EDBp m\xE0u."
+    anchor: {x: NaN, y: NaN, z: NaN}
+  quiz:
+  - question: "Chi\u1EBFc \u1EA5m n\xE0y d\xF9ng \u0111\u1EC3 l\xE0m g\xEC?"
+    options:
+    - "Pha tr\xE0"
+    - "N\u1EA5u c\u01A1m"
+    - "Tr\u1ED3ng c\xE2y"
+    - "\u0110\u1EF1ng b\xFAt"
+    correctIndex: 0
+    explanation: "\u1EA4m d\xF9ng \u0111\u1EC3 pha tr\xE0 m\u1EDDi kh\xE1ch."
+    ages: 7
+  - question: "L\xE0ng g\u1ED1m B\xE1t Tr\xE0ng \u1EDF \u0111\xE2u?"
+    options:
+    - "H\xE0 N\u1ED9i"
+    - "Hu\u1EBF"
+    - "\u0110\xE0 L\u1EA1t"
+    - "C\u1EA7n Th\u01A1"
+    correctIndex: 0
+    explanation: "B\xE1t Tr\xE0ng thu\u1ED9c Gia L\xE2m, H\xE0 N\u1ED9i."
+    ages: 7
+  - question: "L\xE0ng B\xE1t Tr\xE0ng n\u1EB1m b\xEAn b\u1EDD con s\xF4ng n\xE0o?"
+    options:
+    - "S\xF4ng H\u1ED3ng"
+    - "S\xF4ng H\u01B0\u01A1ng"
+    - "S\xF4ng S\xE0i G\xF2n"
+    - "S\xF4ng \u0110\xE0"
+    correctIndex: 0
+    explanation: "B\xE1t Tr\xE0ng n\u1EB1m b\xEAn b\u1EDD s\xF4ng H\u1ED3ng."
+    ages: 6
+  - question: "\u0110i\u1EC1u g\xEC \u0111\u1EB7c bi\u1EC7t \u1EDF l\xE0ng g\u1ED1m
+      B\xE1t Tr\xE0ng so v\u1EDBi nhi\u1EC1u d\xF2ng g\u1ED1m c\u1ED5 kh\xE1c?"
+    options:
+    - "\u0110\xE3 th\u1EA5t truy\u1EC1n"
+    - "V\u1EABn l\xE0m g\u1ED1m \u0111\u1EBFn ng\xE0y nay"
+    - "Ch\u1EC9 l\xE0m \u0111\u1ED3 \u0111\u1ED3ng"
+    - "Ch\u1EC9 l\xE0m g\u1EA1ch"
+    correctIndex: 1
+    explanation: "B\xE1t Tr\xE0ng v\u1EABn s\u1EA3n xu\u1EA5t li\xEAn t\u1EE5c \u0111\u1EBFn
+      nay."
+    ages: 6
+  - question: "L\xE0ng g\u1ED1m B\xE1t Tr\xE0ng h\xECnh th\xE0nh kho\u1EA3ng th\u1EDDi
+      gian n\xE0o?"
+    options:
+    - "Th\u1EBF k\u1EF7 XIV\u2013XV"
+    - "Th\u1EBF k\u1EF7 XX"
+    - "Tr\u01B0\u1EDBc C\xF4ng nguy\xEAn"
+    - "N\u0103m 2000"
+    correctIndex: 0
+    explanation: "L\xE0ng h\xECnh th\xE0nh kho\u1EA3ng th\u1EBF k\u1EF7 XIV\u2013XV."
+    ages: 4

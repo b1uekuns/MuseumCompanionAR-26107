@@ -1,0 +1,188 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 04c0ed8e44518d04aba5a6cd4cb11486, type: 3}
+  m_Name: dongson_jar_daothinh
+  m_EditorClassIdentifier: Assembly-CSharp::MuseumCompanion.Core.ArtifactData
+  id: dongson_jar_daothinh
+  displayName: "Th\u1EA1p \u0111\u1ED3ng \u0110\xE0o Th\u1ECBnh"
+  zone: 0
+  order: 2
+  isCore: 1
+  targetName: A02_ThapDongDaoThinh
+  period: "V\u0103n h\xF3a \u0110\xF4ng S\u01A1n, kho\u1EA3ng th\u1EBF k\u1EF7 III\u2013II
+    tr\u01B0\u1EDBc C\xF4ng nguy\xEAn"
+  origin: "Ph\xE1t hi\u1EC7n n\u0103m 1961 t\u1EA1i x\xE3 \u0110\xE0o Th\u1ECBnh
+    (huy\u1EC7n Tr\u1EA5n Y\xEAn, t\u1EC9nh Y\xEAn B\xE1i), b\xEAn b\u1EDD s\xF4ng
+    H\u1ED3ng. Hi\u1EC7n tr\u01B0ng b\xE0y t\u1EA1i B\u1EA3o t\xE0ng L\u1ECBch s\u1EED
+    Qu\u1ED1c gia (m\xE3 LSb.32967). B\u1EA3o v\u1EADt qu\u1ED1c gia t\u1EEB n\u0103m
+    2012."
+  description:
+    child: "\u0110\xE2y l\xE0 th\u1EA1p \u0111\u1ED3ng \u0110\xE0o Th\u1ECBnh, m\u1ED9t
+      chi\u1EBFc th\xF9ng \u0111\u1ED3ng th\u1EADt to c\xF3 n\u1EAFp h\xECnh n\xF3n.
+      Ng\u01B0\u1EDDi Vi\u1EC7t c\u1ED5 d\xF9ng th\u1EA1p \u0111\u1EC3 \u0111\u1EF1ng
+      th\xF3c g\u1EA1o, \u0111\u1ED3 qu\xFD. Tr\xEAn n\u1EAFp c\xF3 nh\u1EEFng b\u1EE9c
+      t\u01B0\u1EE3ng ng\u01B0\u1EDDi nh\u1ECF x\xEDu, c\xF2n quanh th\xE2n th\u1EA1p
+      c\xF3 nh\u1EEFng con thuy\u1EC1n ch\u1EDF c\xE1c chi\u1EBFn binh!"
+    student: "Th\u1EA1p \u0111\u1ED3ng \u0110\xE0o Th\u1ECBnh \u0111\u01B0\u1EE3c
+      t\xECm th\u1EA5y n\u0103m 1961 b\xEAn b\u1EDD s\xF4ng H\u1ED3ng (Y\xEAn B\xE1i).
+      Th\xE2n th\u1EA1p h\xECnh tr\u1EE5, vai h\u01A1i ph\xECnh r\u1ED3i thu d\u1EA7n
+      v\u1EC1 \u0111\xE1y; mi\u1EC7ng r\u1ED9ng 61 cm, \u0111\xE1y 60 cm. N\u1EAFp
+      h\xECnh n\xF3n c\u1EE5t, ch\xEDnh gi\u1EEFa l\xE0 m\u1EB7t tr\u1EDDi 12 tia,
+      quanh n\u1EAFp c\xF3 4 c\u1EB7p t\u01B0\u1EE3ng ng\u01B0\u1EDDi. Th\xE2n th\u1EA1p
+      \u0111\u01B0\u1EE3c trang tr\xED nhi\u1EC1u b\u0103ng hoa v\u0103n, n\u1ED5i
+      b\u1EADt l\xE0 \u0111o\xE0n thuy\u1EC1n ch\u1EDF chi\u1EBFn binh. Th\u1EA1p
+      d\xF9ng \u0111\u1EC3 \u0111\u1EF1ng l\u01B0\u01A1ng th\u1EF1c v\xE0 \u0111\u1ED3
+      qu\xFD, \u0111\xF4i khi \u0111\u01B0\u1EE3c d\xF9ng trong nghi l\u1EC5."
+    adult: "Th\u1EA1p \u0111\u1ED3ng \u0110\xE0o Th\u1ECBnh l\xE0 m\u1ED9t trong
+      nh\u1EEFng th\u1EA1p \u0110\xF4ng S\u01A1n l\u1EDBn v\xE0 \u0111\u1EB9p nh\u1EA5t
+      t\u1EEBng \u0111\u01B0\u1EE3c ph\xE1t hi\u1EC7n: cao 98 cm, \u0111\u01B0\u1EDDng
+      k\xEDnh mi\u1EC7ng 61 cm, \u0111\xE1y 60 cm; \u0111\u01B0\u1EE3c c\xF4ng nh\u1EADn
+      B\u1EA3o v\u1EADt qu\u1ED1c gia n\u0103m 2012. N\u0103m 1961, m\u1ED9t ng\u01B0\u1EDDi
+      d\xE2n x\xE3 \u0110\xE0o Th\u1ECBnh t\xECnh c\u1EDD t\xECm th\u1EA5y th\u1EA1p
+      \u1EDF ch\u1ED7 b\u1EDD s\xF4ng H\u1ED3ng b\u1ECB s\u1EA1t l\u1EDF; b\xEAn
+      trong c\xF3 m\u1ED9t th\u1EA1p nh\u1ECF h\u01A1n c\xF9ng tro v\xE0 r\u0103ng
+      ng\u01B0\u1EDDi, n\xEAn nhi\u1EC1u nh\xE0 nghi\xEAn c\u1EE9u cho r\u1EB1ng
+      th\u1EA1p t\u1EEBng \u0111\u01B0\u1EE3c d\xF9ng trong mai t\xE1ng. N\u1EAFp
+      h\xECnh n\xF3n c\u1EE5t, \u0111\u1EC9nh n\u1EAFp l\xE0 m\u1EB7t tr\u1EDDi 12
+      tia, bao quanh b\u1EDFi 11 v\xE0nh hoa v\u0103n v\xE0 4 kh\u1ED1i t\u01B0\u1EE3ng
+      nam n\u1EEF giao hoan (nam \u0111\xF3ng kh\u1ED1, \u0111eo dao g\u0103m; n\u1EEF
+      m\u1EB7c v\xE1y ng\u1EAFn), th\u1EC3 hi\u1EC7n t\xEDn ng\u01B0\u1EE1ng ph\u1ED3n
+      th\u1EF1c: c\u1EA7u mong con ng\u01B0\u1EDDi v\xE0 m\xF9a m\xE0ng sinh s\xF4i.
+      Th\xE2n th\u1EA1p c\xF3 25 b\u0103ng hoa v\u0103n: r\u0103ng c\u01B0a, v\xF2ng
+      tr\xF2n ti\u1EBFp tuy\u1EBFn, chim L\u1EA1c v\xE0 6 chi\u1EBFc thuy\u1EC1n
+      ch\u1EDF chi\u1EBFn binh c\u1EA7m cung, gi\xE1o, r\xECu chi\u1EBFn, ph\u1EA3n
+      \xE1nh \u0111\u1EDDi s\u1ED1ng s\xF4ng n\u01B0\u1EDBc v\xE0 s\u1EE9c m\u1EA1nh
+      c\u1EE7a c\u1ED9ng \u0111\u1ED3ng c\u01B0 d\xE2n Vi\u1EC7t c\u1ED5."
+  clue:
+    child: "H\xE3y t\xECm m\u1ED9t chi\u1EBFc th\xF9ng \u0111\u1ED3ng to c\xF3 n\u1EAFp
+      h\xECnh n\xF3n, tr\xEAn n\u1EAFp c\xF3 nh\u1EEFng b\u1EE9c t\u01B0\u1EE3ng
+      ng\u01B0\u1EDDi t\xED hon!"
+    student: "Hi\u1EC7n v\u1EADt n\xE0y d\xF9ng \u0111\u1EC3 \u0111\u1EF1ng l\u01B0\u01A1ng
+      th\u1EF1c, n\u1EAFp c\xF3 m\u1EB7t tr\u1EDDi 12 tia v\xE0 4 c\u1EB7p t\u01B0\u1EE3ng
+      ng\u01B0\u1EDDi."
+    adult: "T\xECm b\u1EA3o v\u1EADt \u0110\xF4ng S\u01A1n t\xECm th\u1EA5y b\xEAn
+      b\u1EDD s\xF4ng H\u1ED3ng n\u0103m 1961, th\xE2n kh\u1EAFc \u0111o\xE0n thuy\u1EC1n
+      chi\u1EBFn."
+  modelPrefab: {fileID: 8635740214179663798, guid: 9c9408881a1bbf4438a2dbee830887e8, type: 3}
+  thumbnail: {fileID: 21300000, guid: 20718d39d68e808479d48015f09b99ae, type: 3}
+  narration:
+    child: {fileID: 8300000, guid: 9af801f283d604441a04eb5cd8b1b187, type: 3}
+    student: {fileID: 8300000, guid: 18f9a690daa0cf8469cd444b34f2a338, type: 3}
+    adult: {fileID: 8300000, guid: f783ce5cc4ceaf740a01e8cda5977f87, type: 3}
+  yearFrom: -300
+  yearTo: -100
+  tapAction: 
+  lightAnchors: []
+  lightPoints: []
+  hotspots:
+  - id: sun12
+    title: "M\u1EB7t tr\u1EDDi 12 tia"
+    localPosition: {x: 0, y: 0.97998047, z: 0}
+    description:
+      child: "Gi\u1EEFa n\u1EAFp c\xF3 h\xECnh \xF4ng m\u1EB7t tr\u1EDDi v\u1EDBi
+        12 tia n\u1EAFng."
+      student: "\u0110\u1EC9nh n\u1EAFp h\xECnh n\xF3n c\u1EE5t l\xE0 m\u1EB7t tr\u1EDDi
+        12 tia, bao quanh b\u1EDFi nhi\u1EC1u v\xE0nh hoa v\u0103n tr\xF2n."
+      adult: "M\u1EB7t tr\u1EDDi 12 tia \u1EDF \u0111\u1EC9nh n\u1EAFp, bao quanh
+        l\xE0 11 v\xE0nh hoa v\u0103n, l\u1EB7p l\u1EA1i bi\u1EC3u t\u01B0\u1EE3ng
+        m\u1EB7t tr\u1EDDi quen thu\u1ED9c tr\xEAn tr\u1ED1ng \u0111\u1ED3ng."
+    anchor: {x: 0, y: 1, z: 0}
+  - id: couples
+    title: "T\u01B0\u1EE3ng ng\u01B0\u1EDDi tr\xEAn n\u1EAFp"
+    localPosition: {x: 0, y: 0.94091797, z: -0.22607422}
+    description:
+      child: "Tr\xEAn n\u1EAFp c\xF3 nh\u1EEFng b\u1EE9c t\u01B0\u1EE3ng ng\u01B0\u1EDDi
+        nh\u1ECF x\xEDu."
+      student: "B\u1ED1n c\u1EB7p t\u01B0\u1EE3ng ng\u01B0\u1EDDi nam v\xE0 n\u1EEF
+        \u0111\u01B0\u1EE3c \u0111\xFAc tr\xEAn s\u01B0\u1EDDn n\u1EAFp, c\xE1ch
+        \u0111\u1EC1u nhau."
+      adult: "B\u1ED1n kh\u1ED1i t\u01B0\u1EE3ng nam n\u1EEF giao hoan (nam \u0111\xF3ng
+        kh\u1ED1, \u0111eo dao g\u0103m; n\u1EEF m\u1EB7c v\xE1y ng\u1EAFn) th\u1EC3
+        hi\u1EC7n t\xEDn ng\u01B0\u1EE1ng ph\u1ED3n th\u1EF1c, c\u1EA7u cho s\u1EF1
+        sinh s\xF4i c\u1EE7a con ng\u01B0\u1EDDi v\xE0 m\xF9a m\xE0ng."
+    anchor: {x: 0, y: 1, z: -0.69}
+  - id: boats
+    title: "\u0110o\xE0n thuy\u1EC1n chi\u1EBFn"
+    localPosition: {x: 0, y: 0.45117188, z: -0.31640625}
+    description:
+      child: "Quanh th\xE2n th\u1EA1p c\xF3 nh\u1EEFng con thuy\u1EC1n ch\u1EDF ng\u01B0\u1EDDi."
+      student: "B\u0103ng hoa v\u0103n gi\u1EEFa th\xE2n kh\u1EAFc nh\u1EEFng chi\u1EBFc
+        thuy\u1EC1n ch\u1EDF chi\u1EBFn binh."
+      adult: "B\u0103ng gi\u1EEFa th\xE2n kh\u1EAFc 6 chi\u1EBFc thuy\u1EC1n chi\u1EBFn
+        m\u0169i cong, ch\u1EDF chi\u1EBFn binh \u0111\u1ED9i m\u0169 l\xF4ng chim
+        c\u1EA7m cung, gi\xE1o, r\xECu chi\u1EBFn; ph\xEDa tr\xEAn c\xF3 chim bay,
+        cho th\u1EA5y vai tr\xF2 quan tr\u1ECDng c\u1EE7a s\xF4ng n\u01B0\u1EDBc
+        trong \u0111\u1EDDi s\u1ED1ng ng\u01B0\u1EDDi \u0110\xF4ng S\u01A1n."
+    anchor: {x: 0, y: 0.46, z: -1}
+  quiz:
+  - question: "Th\u1EA1p \u0111\u1ED3ng \u0110\xE0o Th\u1ECBnh d\xF9ng \u0111\u1EC3
+      l\xE0m g\xEC?"
+    options:
+    - "\u0110\u1EF1ng th\xF3c g\u1EA1o, \u0111\u1ED3 qu\xFD"
+    - "N\u1EA5u canh"
+    - "L\xE0m tr\u1ED1ng"
+    - "L\xE0m m\u0169"
+    correctIndex: 0
+    explanation: "Th\u1EA1p l\xE0 \u0111\u1ED3 \u0111\u1EF1ng l\u01B0\u01A1ng th\u1EF1c
+      v\xE0 \u0111\u1ED3 qu\xFD c\u1EE7a ng\u01B0\u1EDDi Vi\u1EC7t c\u1ED5."
+    ages: 7
+  - question: "Tr\xEAn n\u1EAFp th\u1EA1p \u0110\xE0o Th\u1ECBnh c\xF3 g\xEC?"
+    options:
+    - "T\u01B0\u1EE3ng ng\u01B0\u1EDDi"
+    - "T\u01B0\u1EE3ng r\u1ED3ng"
+    - Hoa sen
+    - "Kh\xF4ng c\xF3 g\xEC"
+    correctIndex: 0
+    explanation: "Tr\xEAn n\u1EAFp c\xF3 4 c\u1EB7p t\u01B0\u1EE3ng ng\u01B0\u1EDDi."
+    ages: 3
+  - question: "H\xECnh g\xEC n\u1EB1m \u1EDF gi\u1EEFa n\u1EAFp th\u1EA1p?"
+    options:
+    - "M\u1EB7t tr\u0103ng"
+    - "M\u1EB7t tr\u1EDDi 12 tia"
+    - "Con c\xE1"
+    - "Ng\xF4i nh\xE0"
+    correctIndex: 1
+    explanation: "Gi\u1EEFa n\u1EAFp l\xE0 m\u1EB7t tr\u1EDDi 12 tia."
+    ages: 7
+  - question: "Th\u1EA1p \u0111\u1ED3ng \u0110\xE0o Th\u1ECBnh \u0111\u01B0\u1EE3c
+      t\xECm th\u1EA5y b\xEAn b\u1EDD con s\xF4ng n\xE0o?"
+    options:
+    - "S\xF4ng M\xE3"
+    - "S\xF4ng H\u1ED3ng"
+    - "S\xF4ng \u0110\xE0"
+    - "S\xF4ng C\u1EEDu Long"
+    correctIndex: 1
+    explanation: "Th\u1EA1p \u0111\u01B0\u1EE3c t\xECm th\u1EA5y n\u0103m 1961 \u1EDF
+      \u0110\xE0o Th\u1ECBnh (Y\xEAn B\xE1i), b\xEAn b\u1EDD s\xF4ng H\u1ED3ng."
+    ages: 6
+  - question: "H\xECnh \u1EA3nh n\xE0o \u0111\u01B0\u1EE3c kh\u1EAFc \u1EDF b\u0103ng
+      gi\u1EEFa th\xE2n th\u1EA1p?"
+    options:
+    - "Thuy\u1EC1n ch\u1EDF chi\u1EBFn binh"
+    - "Ng\u1EF1a k\xE9o xe"
+    - "Voi chi\u1EBFn"
+    - "C\xE2y tre"
+    correctIndex: 0
+    explanation: "B\u0103ng gi\u1EEFa th\xE2n kh\u1EAFc \u0111o\xE0n thuy\u1EC1n
+      ch\u1EDF chi\u1EBFn binh."
+    ages: 6
+  - question: "B\u1ED1n kh\u1ED1i t\u01B0\u1EE3ng nam n\u1EEF tr\xEAn n\u1EAFp th\u1EA1p
+      th\u1EC3 hi\u1EC7n t\xEDn ng\u01B0\u1EE1ng g\xEC?"
+    options:
+    - "Th\u1EDD th\u1EA7n bi\u1EC3n"
+    - "Ph\u1ED3n th\u1EF1c, c\u1EA7u sinh s\xF4i"
+    - "Th\u1EDD th\u1EA7n n\xFAi"
+    - "Th\u1EDD Ph\u1EADt"
+    correctIndex: 1
+    explanation: "T\u01B0\u1EE3ng nam n\u1EEF th\u1EC3 hi\u1EC7n t\xEDn ng\u01B0\u1EE1ng
+      ph\u1ED3n th\u1EF1c, c\u1EA7u mong sinh s\xF4i n\u1EA3y n\u1EDF."
+    ages: 4

@@ -1,0 +1,169 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 04c0ed8e44518d04aba5a6cd4cb11486, type: 3}
+  m_Name: dongson_lamp_kneeling
+  m_EditorClassIdentifier: Assembly-CSharp::MuseumCompanion.Core.ArtifactData
+  id: dongson_lamp_kneeling
+  displayName: "\u0110\xE8n \u0111\u1ED3ng h\xECnh ng\u01B0\u1EDDi qu\u1EF3"
+  zone: 0
+  order: 9
+  isCore: 0
+  targetName: A05_DenDongNguoiQuy
+  period: "V\u0103n h\xF3a \u0110\xF4ng S\u01A1n, kho\u1EA3ng 2.000 n\u0103m tr\u01B0\u1EDBc"
+  origin: "T\xECm th\u1EA5y n\u0103m 1935 trong m\u1ED9 c\u1ED5 \u1EDF L\u1EA1ch
+    Tr\u01B0\u1EDDng (Ho\u1EB1ng H\xF3a, Thanh H\xF3a). B\u1EA3n g\u1ED1c l\u01B0u
+    t\u1EA1i B\u1EA3o t\xE0ng L\u1ECBch s\u1EED Qu\u1ED1c gia; B\u1EA3o v\u1EADt
+    qu\u1ED1c gia \u0111\u1EE3t 1 (2012). M\xF4 h\xECnh 3D trong app do nh\xF3m d\u1EF1ng
+    theo hi\u1EC7n v\u1EADt tr\u01B0ng b\xE0y t\u1EA1i B\u1EA3o t\xE0ng M\u1EF9 thu\u1EADt
+    Vi\u1EC7t Nam."
+  description:
+    child: "\u0110\xE2y l\xE0 c\xE2y \u0111\xE8n b\u1EB1ng \u0111\u1ED3ng c\xF3 h\xECnh
+      m\u1ED9t ng\u01B0\u1EDDi \u0111ang qu\u1EF3. Ng\u01B0\u1EDDi \u1EA5y n\xE2ng
+      m\u1ED9t \u0111\u0129a \u0111\xE8n b\u1EB1ng hai tay, tr\xEAn vai v\xE0 sau
+      l\u01B0ng c\xF2n c\xF3 nh\u1EEFng c\xE0nh cong \u0111\u1EE1 th\xEAm \u0111\u0129a
+      \u0111\xE8n. Em h\xE3y ch\u1EA1m v\xE0o \u0111\xE8n \u0111\u1EC3 th\u1EAFp
+      s\xE1ng c\xE1c ng\u1ECDn l\u1EEDa nh\xE9!"
+    student: "C\xE2y \u0111\xE8n \u0111\u1ED3ng h\xECnh ng\u01B0\u1EDDi qu\u1EF3
+      thu\u1ED9c v\u0103n h\xF3a \u0110\xF4ng S\u01A1n, t\xECm th\u1EA5y n\u0103m
+      1935 \u1EDF L\u1EA1ch Tr\u01B0\u1EDDng (Thanh H\xF3a). Ng\u01B0\u1EDDi \u0111\xE0n
+      \xF4ng c\u1EDFi tr\u1EA7n, \u0111\xF3ng kh\u1ED1, qu\u1EF3 v\xE0 n\xE2ng \u0111\u0129a
+      \u0111\xE8n b\u1EB1ng hai tay; ba c\xE0nh cong h\xECnh ch\u1EEF S tr\xEAn hai
+      vai v\xE0 sau l\u01B0ng \u0111\u1EE1 th\xEAm ba \u0111\u0129a n\u1EEFa, n\xEAn
+      \u0111\xE8n th\u1EAFp \u0111\u01B0\u1EE3c 4 ng\u1ECDn l\u1EEDa c\xF9ng l\xFAc.
+      Tr\xEAn \u0111\xF9i v\xE0 l\u01B0ng c\xF2n c\xF3 c\xE1c t\u01B0\u1EE3ng ng\u01B0\u1EDDi
+      nh\u1ECF."
+    adult: "C\xE2y \u0111\xE8n \u0111\u1ED3ng h\xECnh ng\u01B0\u1EDDi qu\u1EF3 (L\u1EA1ch
+      Tr\u01B0\u1EDDng, Ho\u1EB1ng H\xF3a, Thanh H\xF3a; khai qu\u1EADt n\u0103m
+      1935) l\xE0 t\xE1c ph\u1EA9m \u0111\xFAc \u0111\u1ED3ng ti\xEAu bi\u1EC3u c\u1EE7a
+      v\u0103n h\xF3a \u0110\xF4ng S\u01A1n, \u0111\u01B0\u1EE3c c\xF4ng nh\u1EADn
+      B\u1EA3o v\u1EADt qu\u1ED1c gia \u0111\u1EE3t \u0111\u1EA7u ti\xEAn n\u0103m
+      2012. T\u01B0\u1EE3ng ng\u01B0\u1EDDi qu\u1EF3 d\xE2ng \u0111\u0129a \u0111\xE8n,
+      c\xF9ng ba c\xE0nh ch\u1EEF S \u0111\u1EE1 ba \u0111\u0129a kh\xE1c, t\u1EA1o
+      th\xE0nh b\u1ED1 c\u1EE5c c\xE2n \u0111\u1ED1i v\u1EDBi b\u1ED1n ng\u1ECDn
+      l\u1EEDa. Nh\u1EEFng t\u01B0\u1EE3ng nh\u1ECF \u0111ang qu\u1EF3, th\u1ED5i
+      kh\xE8n tr\xEAn th\xE2n cho th\u1EA5y tr\xECnh \u0111\u1ED9 \u0111\xFAc \u0111\u1ED3ng
+      v\xE0 \xF3c th\u1EA9m m\u1EF9 c\u1EE7a c\u01B0 d\xE2n Vi\u1EC7t c\u1ED5."
+  clue:
+    child: "T\xECm c\xE2y \u0111\xE8n c\xF3 h\xECnh m\u1ED9t ng\u01B0\u1EDDi \u0111ang
+      qu\u1EF3."
+    student: "Hi\u1EC7n v\u1EADt b\u1EB1ng \u0111\u1ED3ng n\xE0y th\u1EAFp \u0111\u01B0\u1EE3c
+      4 ng\u1ECDn l\u1EEDa c\xF9ng l\xFAc."
+    adult: "T\xECm b\u1EA3o v\u1EADt qu\u1ED1c gia t\xECm th\u1EA5y \u1EDF L\u1EA1ch
+      Tr\u01B0\u1EDDng n\u0103m 1935."
+  modelPrefab: {fileID: 6222391542698825385, guid: 2f43c3c91641ea345ac5d7a87e85a8d6, type: 3}
+  thumbnail: {fileID: 21300000, guid: bca4a084f3613dc45814dd4f6638c148, type: 3}
+  narration:
+    child: {fileID: 8300000, guid: 4dc29c641bd5d254384f2e0611007a97, type: 3}
+    student: {fileID: 8300000, guid: a973f495ea55e554db80944e579baa85, type: 3}
+    adult: {fileID: 8300000, guid: 6535b79353d72364fb33186c665f33c9, type: 3}
+  yearFrom: -200
+  yearTo: 200
+  tapAction: lamp
+  lightAnchors:
+  - {x: 0, y: 0.62, z: -0.9}
+  - {x: -0.92, y: 1, z: 0}
+  - {x: 0.92, y: 1, z: 0}
+  - {x: 0, y: 1, z: 0.98}
+  lightPoints:
+  - {x: 0, y: 0.19873047, z: -0.06591797}
+  - {x: -0.16113281, y: 0.3203125, z: 0}
+  - {x: 0.16113281, y: 0.3203125, z: 0}
+  - {x: 0, y: 0.3203125, z: 0.071777344}
+  hotspots:
+  - id: main_dish
+    title: "\u0110\u0129a \u0111\xE8n tr\xEAn hai tay"
+    localPosition: {x: 0, y: 0.16015625, z: -0.0024414062}
+    description:
+      child: "Ng\u01B0\u1EDDi qu\u1EF3 n\xE2ng \u0111\u0129a \u0111\xE8n b\u1EB1ng
+        hai tay."
+      student: "\u0110\u0129a \u0111\xE8n ch\xEDnh \u0111\u01B0\u1EE3c n\xE2ng b\u1EB1ng
+        hai tay ph\xEDa tr\u01B0\u1EDBc ng\u1EF1c."
+      adult: "\u0110\u0129a \u0111\xE8n ch\xEDnh \u0111\u1EB7t tr\xEAn hai b\xE0n
+        tay, t\u01B0 th\u1EBF qu\u1EF3 d\xE2ng trang tr\u1ECDng."
+    anchor: {x: 0, y: 0.5, z: -1}
+  - id: branches
+    title: "C\xE0nh cong ch\u1EEF S"
+    localPosition: {x: -0.008300781, y: 0.23046875, z: 0}
+    description:
+      child: "Nh\u1EEFng c\xE0nh cong nh\u01B0 s\u1EEBng h\u01B0\u01A1u, m\u1ED7i
+        c\xE0nh \u0111\u1EE1 m\u1ED9t \u0111\u0129a \u0111\xE8n."
+      student: "Ba c\xE0nh ch\u1EEF S (hai vai, m\u1ED9t sau l\u01B0ng) m\u1ED7i
+        c\xE0nh \u0111\u1EE1 m\u1ED9t \u0111\u0129a \u0111\xE8n, n\xEAn \u0111\xE8n
+        c\xF3 4 ng\u1ECDn l\u1EEDa."
+      adult: "Ba c\xE0nh ch\u1EEF S g\u1EAFn \u1EDF hai vai v\xE0 l\u01B0ng, m\u1ED7i
+        c\xE0nh \u0111\u1EE1 m\u1ED9t \u0111\u0129a: t\u1ED5ng c\u1ED9ng 4 \u0111\u0129a
+        \u0111\xE8n."
+    anchor: {x: -1, y: 0.72, z: 0}
+  - id: figure
+    title: "Ng\u01B0\u1EDDi qu\u1EF3"
+    localPosition: {x: 0, y: 0.080078125, z: -0.0107421875}
+    description:
+      child: "Ng\u01B0\u1EDDi \u0111\xE0n \xF4ng \u0111ang qu\u1EF3, m\u1EB7c kh\u1ED1."
+      student: "Ng\u01B0\u1EDDi \u0111\xE0n \xF4ng c\u1EDFi tr\u1EA7n, \u0111\xF3ng
+        kh\u1ED1, qu\u1EF3 trong t\u01B0 th\u1EBF d\xE2ng \u0111\xE8n."
+      adult: "T\u01B0\u1EE3ng ng\u01B0\u1EDDi c\u1EDFi tr\u1EA7n, \u0111\xF3ng kh\u1ED1,
+        qu\u1EF3 d\xE2ng \u0111\xE8n; tr\xEAn \u0111\xF9i v\xE0 l\u01B0ng c\xF3 c\xE1c
+        t\u01B0\u1EE3ng nh\u1ECF \u0111ang qu\u1EF3, th\u1ED5i kh\xE8n."
+    anchor: {x: 0, y: 0.25, z: -1}
+  quiz:
+  - question: "C\xE2y \u0111\xE8n c\xF3 h\xECnh g\xEC?"
+    options:
+    - "Ng\u01B0\u1EDDi \u0111ang qu\u1EF3"
+    - Con voi
+    - Con chim
+    - "Ng\xF4i nh\xE0"
+    correctIndex: 0
+    explanation: "\u0110\xE8n c\xF3 h\xECnh m\u1ED9t ng\u01B0\u1EDDi \u0111\xE0n
+      \xF4ng \u0111ang qu\u1EF3 n\xE2ng \u0111\u0129a \u0111\xE8n."
+    ages: 7
+  - question: "C\xE2y \u0111\xE8n th\u1EAFp \u0111\u01B0\u1EE3c m\u1EA5y ng\u1ECDn
+      l\u1EEDa c\xF9ng l\xFAc?"
+    options:
+    - 1
+    - 2
+    - 4
+    - 8
+    correctIndex: 2
+    explanation: "M\u1ED9t \u0111\u0129a tr\xEAn hai tay v\xE0 ba \u0111\u0129a tr\xEAn
+      ba c\xE0nh ch\u1EEF S: t\u1ED5ng c\u1ED9ng 4."
+    ages: 7
+  - question: "\u0110\xE8n \u0111\u01B0\u1EE3c l\xE0m b\u1EB1ng ch\u1EA5t li\u1EC7u
+      g\xEC?"
+    options:
+    - "G\u1ED7"
+    - "\u0110\u1ED3ng"
+    - "G\u1ED1m"
+    - "\u0110\xE1"
+    correctIndex: 1
+    explanation: "C\xE2y \u0111\xE8n \u0111\u01B0\u1EE3c \u0111\xFAc b\u1EB1ng \u0111\u1ED3ng."
+    ages: 7
+  - question: "\u0110\xE8n \u0111\u01B0\u1EE3c t\xECm th\u1EA5y \u1EDF \u0111\xE2u?"
+    options:
+    - "L\u1EA1ch Tr\u01B0\u1EDDng (Thanh H\xF3a)"
+    - "\u0110\u1ED3 S\u01A1n (H\u1EA3i Ph\xF2ng)"
+    - "Sa Hu\u1EF3nh (Qu\u1EA3ng Ng\xE3i)"
+    - "B\xE1t Tr\xE0ng (H\xE0 N\u1ED9i)"
+    correctIndex: 0
+    explanation: "\u0110\xE8n t\xECm th\u1EA5y n\u0103m 1935 trong m\u1ED9 c\u1ED5
+      \u1EDF L\u1EA1ch Tr\u01B0\u1EDDng."
+    ages: 6
+  - question: "\u0110\xE8n \u0111\u01B0\u1EE3c c\xF4ng nh\u1EADn B\u1EA3o v\u1EADt
+      qu\u1ED1c gia n\u0103m n\xE0o?"
+    options:
+    - 2000
+    - 2012
+    - 2018
+    - 2023
+    correctIndex: 1
+    explanation: "\u0110\xE8n l\xE0 B\u1EA3o v\u1EADt qu\u1ED1c gia \u0111\u1EE3t
+      1, n\u0103m 2012."
+    ages: 4

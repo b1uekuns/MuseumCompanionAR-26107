@@ -1,0 +1,10 @@
+newmtl chudau_glaze
+Kd 0.910 0.890 0.800
+map_Kd ../Textures/ceramic_chudau_vase_albedo.png
+
+newmtl chudau_inner
+Kd 0.860 0.850 0.800
+
+newmtl chudau_foot
+Kd 0.620 0.450 0.320
+

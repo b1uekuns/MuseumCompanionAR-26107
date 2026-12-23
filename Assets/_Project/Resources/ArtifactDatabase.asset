@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a596375497763e84d8b8e909370b85cc, type: 3}
+  m_Name: ArtifactDatabase
+  m_EditorClassIdentifier: Assembly-CSharp::MuseumCompanion.Core.ArtifactDatabase
+  artifacts:
+  - {fileID: 11400000, guid: da0f9e34e5d54c048ac8774f1bf96f73, type: 2}
+  - {fileID: 11400000, guid: 1e0801f4807f59744b7b028316b45965, type: 2}
+  - {fileID: 11400000, guid: 729a0f01a55373342978545ccc87f1d6, type: 2}
+  - {fileID: 11400000, guid: 995895582c8926a47a2beb09f4c63c39, type: 2}
+  - {fileID: 11400000, guid: 8f120280c62720946a677aa6acf3dfb4, type: 2}
+  - {fileID: 11400000, guid: 1a5a3068076986d418176c0f91effe8d, type: 2}
+  - {fileID: 11400000, guid: 59af68d6f3d7c714fae6779ffb4490a8, type: 2}
+  - {fileID: 11400000, guid: c9bf4f165a5677341bb186f0e3a37cc3, type: 2}
+  - {fileID: 11400000, guid: 093b18e1a20269f4f88ceb0838e23bda, type: 2}
+  - {fileID: 11400000, guid: 56ae5cf16c123134f85518645ede472a, type: 2}
+  - {fileID: 11400000, guid: ec8fa97f991c6f74bacb413aca9a7fbb, type: 2}
+  - {fileID: 11400000, guid: 8e30c95d9b026d74ab2730f3516fd12a, type: 2}
+  - {fileID: 11400000, guid: 50e1c5a1f93768b41a394a26c9e8f9b8, type: 2}
+  - {fileID: 11400000, guid: 16c0db7ff6dfffe4db29cff92e79484b, type: 2}
+  - {fileID: 11400000, guid: 3eba2e8caa2cc8542ad576317f111c8a, type: 2}

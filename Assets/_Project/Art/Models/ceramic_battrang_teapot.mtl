@@ -1,0 +1,10 @@
+newmtl teapot_glaze
+Kd 0.880 0.850 0.770
+map_Kd ../Textures/ceramic_battrang_teapot_albedo.png
+
+newmtl teapot_inner
+Kd 0.800 0.760 0.660
+
+newmtl teapot_foot
+Kd 0.550 0.450 0.360
+

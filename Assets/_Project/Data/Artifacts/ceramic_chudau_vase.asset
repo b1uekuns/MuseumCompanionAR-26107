@@ -1,0 +1,161 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 04c0ed8e44518d04aba5a6cd4cb11486, type: 3}
+  m_Name: ceramic_chudau_vase
+  m_EditorClassIdentifier: Assembly-CSharp::MuseumCompanion.Core.ArtifactData
+  id: ceramic_chudau_vase
+  displayName: "B\xECnh g\u1ED1m men lam Chu \u0110\u1EADu"
+  zone: 1
+  order: 7
+  isCore: 1
+  targetName: B03_BinhMenLamChuDau
+  period: "Th\u1EBF k\u1EF7 XV\u2013XVI (th\u1EDDi L\xEA s\u01A1 \u2013 M\u1EA1c)"
+  origin: "L\xF2 g\u1ED1m Chu \u0110\u1EADu, ch\xE2u Nam S\xE1ch x\u01B0a (tr\u01B0\u1EDBc
+    thu\u1ED9c t\u1EC9nh H\u1EA3i D\u01B0\u01A1ng, nay thu\u1ED9c H\u1EA3i Ph\xF2ng).
+    Chi\u1EBFc b\xECnh hoa lam Chu \u0110\u1EADu n\u1ED5i ti\u1EBFng nh\u1EA5t hi\u1EC7n
+    \u1EDF B\u1EA3o t\xE0ng Topkap\u0131 (Istanbul, Th\u1ED5 Nh\u0129 K\u1EF3)."
+  description:
+    child: "\u0110\xE2y l\xE0 b\xECnh g\u1ED1m men lam Chu \u0110\u1EADu, tr\xEAn
+      n\u1EC1n tr\u1EAFng v\u1EBD nh\u1EEFng h\xECnh hoa l\xE1 m\xE0u xanh lam r\u1EA5t
+      \u0111\u1EB9p. Ng\xE0y x\u01B0a, g\u1ED1m Chu \u0110\u1EADu \u0111\u01B0\u1EE3c
+      ch\u1EDF b\u1EB1ng thuy\u1EC1n \u0111i b\xE1n \u1EDF r\u1EA5t nhi\u1EC1u n\u01B0\u1EDBc
+      xa x\xF4i."
+    student: "G\u1ED1m hoa lam Chu \u0110\u1EADu (H\u1EA3i D\u01B0\u01A1ng) \u0111\u01B0\u1EE3c
+      v\u1EBD m\xE0u xanh lam d\u01B0\u1EDBi l\u1EDBp men tr\u1EAFng trong, ph\xE1t
+      tri\u1EC3n m\u1EA1nh v\xE0o th\u1EBF k\u1EF7 XV\u2013XVI. G\u1ED1m Chu \u0110\u1EADu
+      t\u1EEBng \u0111\u01B0\u1EE3c xu\u1EA5t kh\u1EA9u sang nhi\u1EC1u n\u01B0\u1EDBc
+      ch\xE2u \xC1, Trung \u0110\xF4ng. M\u1ED9t chi\u1EBFc b\xECnh Chu \u0110\u1EADu
+      cao 54 cm hi\u1EC7n \u1EDF B\u1EA3o t\xE0ng Topkap\u0131 (Th\u1ED5 Nh\u0129
+      K\u1EF3) c\xF3 d\xF2ng ch\u1EEF ghi n\u0103m 1450 v\xE0 t\xEAn ng\u01B0\u1EDDi
+      th\u1EE3 l\xE0 B\xF9i Th\u1ECB H\xFD. B\xECnh c\xF3 th\xE2n tr\xF2n, c\u1ED5
+      cao, th\xE2n v\u1EBD hoa m\u1EABu \u0111\u01A1n d\xE2y leo."
+    adult: "G\u1ED1m hoa lam Chu \u0110\u1EADu l\xE0 d\xF2ng g\u1ED1m v\u1EBD lam
+      d\u01B0\u1EDBi men (d\xF9ng \xF4-x\xEDt coban) \u0111\u1EA1t tr\xECnh \u0111\u1ED9
+      cao nh\u1EA5t c\u1EE7a \u0110\u1EA1i Vi\u1EC7t th\u1EBF k\u1EF7 XV\u2013XVI
+      v\xE0 l\xE0 m\u1EB7t h\xE0ng xu\u1EA5t kh\u1EA9u quan tr\u1ECDng. Chi\u1EBFc
+      b\xECnh cao 54 cm \u1EDF B\u1EA3o t\xE0ng Topkap\u0131 mang 13 ch\u1EEF H\xE1n
+      quanh vai: \u201CTh\xE1i H\xF2a b\xE1t ni\xEAn, Nam S\xE1ch ch\xE2u t\u01B0\u1EE3ng
+      nh\xE2n B\xF9i Th\u1ECB H\xFD b\xFAt\u201D, t\u1EE9c \u0111\u01B0\u1EE3c v\u1EBD
+      n\u0103m 1450 b\u1EDFi ng\u01B0\u1EDDi th\u1EE3 B\xF9i Th\u1ECB H\xFD \u1EDF
+      ch\xE2u Nam S\xE1ch. N\u0103m 1980, m\u1ED9t nh\xE0 ngo\u1EA1i giao Nh\u1EADt
+      B\u1EA3n ch\xFA \xFD \u0111\u1EBFn chi\u1EBFc b\xECnh n\xE0y; t\u1EEB \u0111\xF3
+      c\xE1c nh\xE0 kh\u1EA3o c\u1ED5 Vi\u1EC7t Nam t\xECm l\u1EA1i \u0111\u01B0\u1EE3c
+      d\u1EA5u t\xEDch l\xF2 Chu \u0110\u1EADu, d\xF2ng g\u1ED1m t\u1EEBng b\u1ECB
+      th\u1EA5t truy\u1EC1n sau khi v\xF9ng Nam S\xE1ch b\u1ECB t\xE0n ph\xE1 cu\u1ED1i
+      th\u1EBF k\u1EF7 XVI. M\xF4 h\xECnh trong \u1EE9ng d\u1EE5ng d\u1EF1ng theo
+      b\u1EA3n ph\u1EE5c ch\u1EBF chi\u1EBFc b\xECnh n\xE0y c\u1EE7a l\xF2 Chu \u0110\u1EADu:
+      th\xE2n c\u1EA7u, c\u1ED5 cao h\xECnh tr\u1EE5, vai c\xF3 b\u0103ng c\xE1nh
+      sen v\xE0 d\xF2ng ch\u1EEF xen m\xE2y cu\u1ED9n, th\xE2n v\u1EBD hoa m\u1EABu
+      \u0111\u01A1n d\xE2y."
+  clue:
+    child: "H\xE3y t\xECm m\u1ED9t chi\u1EBFc b\xECnh tr\u1EAFng c\xF3 hoa l\xE1
+      v\u1EBD m\xE0u xanh lam!"
+    student: "Hi\u1EC7n v\u1EADt n\xE0y \u0111\u01B0\u1EE3c v\u1EBD m\xE0u lam d\u01B0\u1EDBi
+      men, t\u1EEBng \u0111\u01B0\u1EE3c ch\u1EDF \u0111i b\xE1n \u1EDF nhi\u1EC1u
+      n\u01B0\u1EDBc xa."
+    adult: "T\xECm d\xF2ng g\u1ED1m c\xF3 m\u1ED9t chi\u1EBFc b\xECnh k\xFD t\xEAn
+      ng\u01B0\u1EDDi th\u1EE3 B\xF9i Th\u1ECB H\xFD, n\u0103m 1450, \u0111ang \u1EDF
+      Th\u1ED5 Nh\u0129 K\u1EF3."
+  modelPrefab: {fileID: 8841137943865800401, guid: 8033028159944d64ea76306ec5c9d144, type: 3}
+  thumbnail: {fileID: 21300000, guid: 3527741eee97e7b4e962a2f69aaeceb4, type: 3}
+  narration:
+    child: {fileID: 8300000, guid: dd27d32a821a6ed438ebc1cf1b852639, type: 3}
+    student: {fileID: 8300000, guid: 31f5703ffa8500d42be2fb05fdf38140, type: 3}
+    adult: {fileID: 8300000, guid: 0834f831cfd2ff449820a9c7390b5287, type: 3}
+  yearFrom: 1400
+  yearTo: 1600
+  tapAction: 
+  lightAnchors: []
+  lightPoints: []
+  hotspots:
+  - id: blue
+    title: "V\u1EBD lam d\u01B0\u1EDBi men"
+    localPosition: {x: 0, y: 0.22705078, z: -0.15136719}
+    description:
+      child: "Nh\u1EEFng b\xF4ng hoa m\u1EABu \u0111\u01A1n to \u0111\u01B0\u1EE3c
+        v\u1EBD b\u1EB1ng m\xE0u xanh lam."
+      student: "Th\xE2n b\xECnh v\u1EBD hoa m\u1EABu \u0111\u01A1n d\xE2y leo b\u1EB1ng
+        m\xE0u lam d\u01B0\u1EDBi l\u1EDBp men tr\u1EAFng trong."
+      adult: "M\xE0u lam t\u1EEB \xF4-x\xEDt coban \u0111\u01B0\u1EE3c v\u1EBD tr\u1EF1c
+        ti\u1EBFp l\xEAn c\u1ED1t g\u1ED1m tr\u01B0\u1EDBc khi ph\u1EE7 men trong;
+        th\xE2n b\xECnh v\u1EBD hoa m\u1EABu \u0111\u01A1n d\xE2y leo, \u0111\u1EC1
+        t\xE0i t\u01B0\u1EE3ng tr\u01B0ng cho s\u1EF1 gi\xE0u sang."
+    anchor: {x: 0, y: 0.42, z: -1}
+  - id: shoulder
+    title: "D\xF2ng ch\u1EEF tr\xEAn vai b\xECnh"
+    localPosition: {x: 0, y: 0.19970703, z: -0.1616211}
+    description:
+      child: "Quanh vai b\xECnh c\xF3 m\u1ED9t h\xE0ng ch\u1EEF H\xE1n cho bi\u1EBFt
+        ai \u0111\xE3 v\u1EBD chi\u1EBFc b\xECnh."
+      student: "Quanh vai b\xECnh c\xF3 13 ch\u1EEF H\xE1n ghi n\u0103m 1450 v\xE0
+        t\xEAn ng\u01B0\u1EDDi th\u1EE3 B\xF9i Th\u1ECB H\xFD \u1EDF ch\xE2u Nam
+        S\xE1ch."
+      adult: "Quanh vai l\xE0 13 ch\u1EEF H\xE1n \u5927\u548C\u516B\u5E74\u5320\u4EBA\u5357\u7B56\u5DDE\u88F4\u6C0F\u6232\u7B46,
+        th\u01B0\u1EDDng \u0111\u1ECDc l\xE0 \u201CTh\xE1i H\xF2a b\xE1t ni\xEAn,
+        Nam S\xE1ch ch\xE2u t\u01B0\u1EE3ng nh\xE2n B\xF9i Th\u1ECB H\xFD b\xFAt\u201D:
+        n\u0103m 1450, th\u1EE3 B\xF9i Th\u1ECB H\xFD \u1EDF ch\xE2u Nam S\xE1ch
+        v\u1EBD. Ph\xEDa tr\xEAn l\xE0 b\u0103ng c\xE1nh sen c\xF3 hoa b\xEAn trong."
+    anchor: {x: 0, y: 0.37, z: -1}
+  quiz:
+  - question: "Hoa v\u0103n tr\xEAn g\u1ED1m Chu \u0110\u1EADu c\xF3 m\xE0u g\xEC?"
+    options:
+    - Xanh lam
+    - "N\xE2u"
+    - "\u0110\u1ECF"
+    - "V\xE0ng"
+    correctIndex: 0
+    explanation: "G\u1ED1m Chu \u0110\u1EADu v\u1EBD m\xE0u xanh lam."
+    ages: 7
+  - question: "Ng\xE0y x\u01B0a g\u1ED1m Chu \u0110\u1EADu \u0111\u01B0\u1EE3c ch\u1EDF
+      \u0111i b\xE1n b\u1EB1ng g\xEC?"
+    options:
+    - "M\xE1y bay"
+    - "Thuy\u1EC1n"
+    - "T\xE0u h\u1ECFa"
+    - "Xe m\xE1y"
+    correctIndex: 1
+    explanation: "G\u1ED1m Chu \u0110\u1EADu \u0111\u01B0\u1EE3c ch\u1EDF b\u1EB1ng
+      thuy\u1EC1n \u0111i b\xE1n \u1EDF nhi\u1EC1u n\u01B0\u1EDBc."
+    ages: 3
+  - question: "Tr\u01B0\u1EDBc n\u0103m 2025, l\xE0ng g\u1ED1m Chu \u0110\u1EADu
+      thu\u1ED9c t\u1EC9nh n\xE0o?"
+    options:
+    - "H\u1EA3i D\u01B0\u01A1ng"
+    - "Qu\u1EA3ng Nam"
+    - "B\xECnh D\u01B0\u01A1ng"
+    - "L\xE0o Cai"
+    correctIndex: 0
+    explanation: "Chu \u0110\u1EADu tr\u01B0\u1EDBc thu\u1ED9c t\u1EC9nh H\u1EA3i
+      D\u01B0\u01A1ng, nay thu\u1ED9c th\xE0nh ph\u1ED1 H\u1EA3i Ph\xF2ng."
+    ages: 7
+  - question: "Chi\u1EBFc b\xECnh Chu \u0110\u1EADu ghi n\u0103m 1450 hi\u1EC7n \u1EDF
+      b\u1EA3o t\xE0ng n\xE0o?"
+    options:
+    - "B\u1EA3o t\xE0ng Louvre"
+    - "B\u1EA3o t\xE0ng Topkap\u0131"
+    - "B\u1EA3o t\xE0ng Anh"
+    - "B\u1EA3o t\xE0ng H\xE0 N\u1ED9i"
+    correctIndex: 1
+    explanation: "Chi\u1EBFc b\xECnh \u0111ang \u1EDF B\u1EA3o t\xE0ng Topkap\u0131
+      (Istanbul)."
+    ages: 6
+  - question: "Ng\u01B0\u1EDDi th\u1EE3 k\xFD t\xEAn tr\xEAn chi\u1EBFc b\xECnh Chu
+      \u0110\u1EADu \u1EDF Topkap\u0131 l\xE0 ai?"
+    options:
+    - "B\xF9i Th\u1ECB H\xFD"
+    - "Nguy\u1EC5n Tr\xE3i"
+    - "L\xEA L\u1EE3i"
+    - "Tr\u1EA7n H\u01B0ng \u0110\u1EA1o"
+    correctIndex: 0
+    explanation: "D\xF2ng ch\u1EEF ghi \u201CNam S\xE1ch ch\xE2u t\u01B0\u1EE3ng
+      nh\xE2n B\xF9i Th\u1ECB H\xFD b\xFAt\u201D."
+    ages: 4

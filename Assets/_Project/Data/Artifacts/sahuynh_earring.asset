@@ -1,0 +1,140 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 04c0ed8e44518d04aba5a6cd4cb11486, type: 3}
+  m_Name: sahuynh_earring
+  m_EditorClassIdentifier: Assembly-CSharp::MuseumCompanion.Core.ArtifactData
+  id: sahuynh_earring
+  displayName: "Khuy\xEAn tai hai \u0111\u1EA7u th\xFA"
+  zone: 0
+  order: 11
+  isCore: 0
+  targetName: A07_KhuyenTaiSaHuynh
+  period: "V\u0103n h\xF3a Sa Hu\u1EF3nh, kho\u1EA3ng 2.500\u20132.000 n\u0103m tr\u01B0\u1EDBc"
+  origin: "Lo\u1EA1i khuy\xEAn tai ti\xEAu bi\u1EC3u c\u1EE7a v\u0103n h\xF3a Sa
+    Hu\u1EF3nh (mi\u1EC1n Trung v\xE0 Nam Trung B\u1ED9), t\xECm th\u1EA5y \u1EDF
+    nhi\u1EC1u di ch\u1EC9 nh\u01B0 Sa Hu\u1EF3nh (Qu\u1EA3ng Ng\xE3i), Gi\u1ED3ng
+    C\xE1 V\u1ED3 (TP. H\u1ED3 Ch\xED Minh). M\xF4 h\xECnh 3D trong app do nh\xF3m
+    d\u1EF1ng theo hi\u1EC7n v\u1EADt tr\u01B0ng b\xE0y t\u1EA1i B\u1EA3o t\xE0ng
+    M\u1EF9 thu\u1EADt Vi\u1EC7t Nam."
+  description:
+    child: "\u0110\xE2y l\xE0 chi\u1EBFc khuy\xEAn tai b\u1EB1ng ng\u1ECDc c\u1EE7a
+      ng\u01B0\u1EDDi x\u01B0a \u1EDF mi\u1EC1n Trung. Hai \u0111\u1EA7u khuy\xEAn
+      tai l\xE0 hai \u0111\u1EA7u con th\xFA quay ra hai ph\xEDa. Chi\u1EBFc khuy\xEAn
+      ch\u1EC9 to b\u1EB1ng \u0111\u1ED1t ng\xF3n tay th\xF4i!"
+    student: "Khuy\xEAn tai hai \u0111\u1EA7u th\xFA l\xE0 \u0111\u1ED3 trang s\u1EE9c
+      ti\xEAu bi\u1EC3u c\u1EE7a v\u0103n h\xF3a Sa Hu\u1EF3nh, c\xF9ng th\u1EDDi
+      v\u1EDBi v\u0103n h\xF3a \u0110\xF4ng S\u01A1n \u1EDF mi\u1EC1n B\u1EAFc. Khuy\xEAn
+      l\xE0m b\u1EB1ng ng\u1ECDc (nephrite) ho\u1EB7c th\u1EE7y tinh, m\xE0i r\u1EA5t
+      c\xF4ng phu. Lo\u1EA1i khuy\xEAn n\xE0y c\xF2n \u0111\u01B0\u1EE3c t\xECm th\u1EA5y
+      \u1EDF Philippines, \u0110\xE0i Loan, Th\xE1i Lan, cho th\u1EA5y ng\u01B0\u1EDDi
+      Sa Hu\u1EF3nh bu\xF4n b\xE1n, giao l\u01B0u v\u1EDBi nhi\u1EC1u v\xF9ng."
+    adult: "Khuy\xEAn tai hai \u0111\u1EA7u th\xFA l\xE0 lo\u1EA1i h\xECnh trang
+      s\u1EE9c \u0111\u1EB7c tr\u01B0ng c\u1EE7a v\u0103n h\xF3a Sa Hu\u1EF3nh (kho\u1EA3ng
+      2.500\u20132.000 n\u0103m tr\u01B0\u1EDBc), ch\u1EBF t\xE1c ch\u1EE7 y\u1EBFu
+      t\u1EEB ng\u1ECDc nephrite v\xE0 th\u1EE7y tinh. H\xE0ng tr\u0103m chi\u1EBFc
+      \u0111\xE3 \u0111\u01B0\u1EE3c t\xECm th\u1EA5y \u1EDF Vi\u1EC7t Nam; khuy\xEAn
+      c\xF9ng ki\u1EC3u c\u0169ng c\xF3 \u1EDF Philippines, \u0110\xE0i Loan, Th\xE1i
+      Lan, l\xE0 b\u1EB1ng ch\u1EE9ng v\u1EC1 m\u1EA1ng l\u01B0\u1EDBi trao \u0111\u1ED5i
+      trong khu v\u1EF1c. Ngu\u1ED3n ng\u1ECDc nguy\xEAn li\u1EC7u (c\xF3 gi\u1EA3
+      thuy\u1EBFt t\u1EEB \u0110\xE0i Loan) v\u1EABn \u0111ang \u0111\u01B0\u1EE3c
+      nghi\xEAn c\u1EE9u."
+  clue:
+    child: "T\xECm chi\u1EBFc khuy\xEAn tai c\xF3 hai \u0111\u1EA7u con th\xFA."
+    student: "Hi\u1EC7n v\u1EADt trang s\u1EE9c n\xE0y c\u1EE7a v\u0103n h\xF3a Sa
+      Hu\u1EF3nh."
+    adult: "T\xECm lo\u1EA1i trang s\u1EE9c cho th\u1EA5y ng\u01B0\u1EDDi Sa Hu\u1EF3nh
+      giao l\u01B0u kh\u1EAFp \u0110\xF4ng Nam \xC1."
+  modelPrefab: {fileID: 1792487264347561327, guid: 01eeec7bea930ce4ba22cc1fa594369f, type: 3}
+  thumbnail: {fileID: 21300000, guid: 13ecc236556dfee4eab42d8bbc8a1a91, type: 3}
+  narration:
+    child: {fileID: 8300000, guid: b6663202cb65d644dbfe8b945544b73e, type: 3}
+    student: {fileID: 8300000, guid: 06fb44f673fe7f146b76372e9b099c05, type: 3}
+    adult: {fileID: 8300000, guid: ba9eab17ea734cd47b4560e87f9bd199, type: 3}
+  yearFrom: -500
+  yearTo: -500
+  tapAction: 
+  lightAnchors: []
+  lightPoints: []
+  hotspots:
+  - id: heads
+    title: "Hai \u0111\u1EA7u th\xFA"
+    localPosition: {x: 0.022949219, y: 0.005859375, z: 0}
+    description:
+      child: "Hai \u0111\u1EA7u con th\xFA quay ra hai ph\xEDa."
+      student: "Hai \u0111\u1EA7u th\xFA quay ra hai ph\xEDa l\xE0 ki\u1EC3u khuy\xEAn
+        \u0111\u1EB7c tr\u01B0ng nh\u1EA5t c\u1EE7a Sa Hu\u1EF3nh."
+      adult: "Hai \u0111\u1EA7u th\xFA \u0111\u1ED1i x\u1EE9ng quay ra hai ph\xEDa;
+        c\xE1c ngu\u1ED3n ch\xEDnh th\u1ED1ng g\u1ECDi chung l\xE0 \"th\xFA hai \u0111\u1EA7u\",
+        ch\u01B0a x\xE1c \u0111\u1ECBnh lo\xE0i."
+    anchor: {x: 1, y: 0.6, z: 0}
+  - id: jade
+    title: "M\u1EB7t ng\u1ECDc m\xE0i b\xF3ng"
+    localPosition: {x: 0, y: 0.0068359375, z: 0}
+    description:
+      child: "Ng\u1ECDc \u0111\u01B0\u1EE3c m\xE0i nh\u1EB5n b\xF3ng."
+      student: "Ng\u01B0\u1EDDi x\u01B0a m\xE0i ng\u1ECDc r\u1EA5t c\u1EE9ng ch\u1EC9
+        b\u1EB1ng d\u1EE5ng c\u1EE5 th\xF4 s\u01A1."
+      adult: "Ng\u1ECDc nephrite r\u1EA5t c\u1EE9ng; vi\u1EC7c m\xE0i, khoan b\u1EB1ng
+        c\xF4ng c\u1EE5 th\xF4 s\u01A1 \u0111\xF2i h\u1ECFi k\u1EF9 thu\u1EADt v\xE0
+        th\u1EDDi gian l\u1EDBn."
+    anchor: {x: 0, y: 1, z: 0}
+  quiz:
+  - question: "Khuy\xEAn tai c\xF3 m\u1EA5y \u0111\u1EA7u th\xFA?"
+    options:
+    - 1
+    - 2
+    - 3
+    - 4
+    correctIndex: 1
+    explanation: "Khuy\xEAn tai c\xF3 hai \u0111\u1EA7u th\xFA quay ra hai ph\xEDa."
+    ages: 7
+  - question: "Khuy\xEAn tai thu\u1ED9c n\u1EC1n v\u0103n h\xF3a n\xE0o?"
+    options:
+    - "\u0110\xF4ng S\u01A1n"
+    - "Sa Hu\u1EF3nh"
+    - "\xD3c Eo"
+    - "H\xF2a B\xECnh"
+    correctIndex: 1
+    explanation: "\u0110\xE2y l\xE0 trang s\u1EE9c ti\xEAu bi\u1EC3u c\u1EE7a v\u0103n
+      h\xF3a Sa Hu\u1EF3nh."
+    ages: 7
+  - question: "Khuy\xEAn tai \u0111\u01B0\u1EE3c l\xE0m b\u1EB1ng g\xEC?"
+    options:
+    - "Ng\u1ECDc ho\u1EB7c th\u1EE7y tinh"
+    - "G\u1ED7"
+    - "\u0110\u1ED3ng"
+    - "Gi\u1EA5y"
+    correctIndex: 0
+    explanation: "Khuy\xEAn l\xE0m b\u1EB1ng ng\u1ECDc nephrite ho\u1EB7c th\u1EE7y
+      tinh."
+    ages: 6
+  - question: "V\u0103n h\xF3a Sa Hu\u1EF3nh ph\xE1t tri\u1EC3n \u1EDF v\xF9ng n\xE0o?"
+    options:
+    - "Mi\u1EC1n n\xFAi ph\xEDa B\u1EAFc"
+    - "\u0110\u1ED3ng b\u1EB1ng s\xF4ng H\u1ED3ng"
+    - "Mi\u1EC1n Trung v\xE0 Nam Trung B\u1ED9"
+    - "T\xE2y Nguy\xEAn"
+    correctIndex: 2
+    explanation: "V\u0103n h\xF3a Sa Hu\u1EF3nh ph\xE2n b\u1ED1 \u1EDF duy\xEAn h\u1EA3i
+      mi\u1EC1n Trung v\xE0 Nam Trung B\u1ED9."
+    ages: 6
+  - question: "Khuy\xEAn tai c\xF9ng ki\u1EC3u c\xF2n \u0111\u01B0\u1EE3c t\xECm
+      th\u1EA5y \u1EDF \u0111\xE2u?"
+    options:
+    - "Ch\u1EC9 \u1EDF Vi\u1EC7t Nam"
+    - "Philippines, \u0110\xE0i Loan, Th\xE1i Lan"
+    - "Ch\xE2u \xC2u"
+    - "Ch\xE2u Phi"
+    correctIndex: 1
+    explanation: "Khuy\xEAn c\xF9ng ki\u1EC3u c\xF3 \u1EDF nhi\u1EC1u n\u01B0\u1EDBc
+      \u0110\xF4ng Nam \xC1, cho th\u1EA5y c\xF3 giao l\u01B0u bu\xF4n b\xE1n."
+    ages: 4

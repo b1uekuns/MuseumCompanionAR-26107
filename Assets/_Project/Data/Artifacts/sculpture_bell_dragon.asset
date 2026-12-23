@@ -1,0 +1,134 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 04c0ed8e44518d04aba5a6cd4cb11486, type: 3}
+  m_Name: sculpture_bell_dragon
+  m_EditorClassIdentifier: Assembly-CSharp::MuseumCompanion.Core.ArtifactData
+  id: sculpture_bell_dragon
+  displayName: "Chu\xF4ng \u0111\u1ED3ng quai r\u1ED3ng"
+  zone: 2
+  order: 15
+  isCore: 0
+  targetName: C03_ChuongQuaiRong
+  period: "M\u1EF9 thu\u1EADt L\xFD \u2013 Tr\u1EA7n"
+  origin: "Tr\u01B0ng b\xE0y \u1EDF khu m\u1EF9 thu\u1EADt L\xFD \u2013 Tr\u1EA7n,
+    B\u1EA3o t\xE0ng M\u1EF9 thu\u1EADt Vi\u1EC7t Nam. M\xF4 h\xECnh cao kho\u1EA3ng
+    1,27 m. M\xF4 h\xECnh 3D trong app do nh\xF3m d\u1EF1ng theo hi\u1EC7n v\u1EADt
+    tr\u01B0ng b\xE0y t\u1EA1i B\u1EA3o t\xE0ng M\u1EF9 thu\u1EADt Vi\u1EC7t Nam."
+  description:
+    child: "\u0110\xE2y l\xE0 chi\u1EBFc chu\xF4ng \u0111\u1ED3ng th\u1EADt to trong
+      ch\xF9a. Tr\xEAn \u0111\u1EC9nh chu\xF4ng c\xF3 hai con r\u1ED3ng l\xE0m quai
+      \u0111\u1EC3 treo. Em ch\u1EA1m v\xE0o chu\xF4ng \u0111\u1EC3 nghe ti\u1EBFng
+      chu\xF4ng ng\xE2n nh\xE9!"
+    student: "Chu\xF4ng \u0111\u1ED3ng l\xE0 ph\xE1p kh\xED trong ch\xF9a, \u0111\u1EC1n.
+      Quai chu\xF4ng l\xE0 hai con r\u1ED3ng (b\u1ED3 lao) quay l\u01B0ng v\xE0o
+      nhau th\xE0nh v\xF2ng cung \u0111\u1EC3 treo. Th\xE2n chu\xF4ng chia th\xE0nh
+      c\xE1c \xF4 b\u1EB1ng g\u1EDD n\u1ED5i; ng\u01B0\u1EDDi ta \u0111\xE1nh chu\xF4ng
+      v\xE0o c\xE1c n\xFAm h\xECnh hoa sen. Chu\xF4ng c\u1ED5 n\u1ED5i ti\u1EBFng
+      nh\u1EA5t th\u1EDDi Tr\u1EA7n l\xE0 chu\xF4ng ch\xF9a V\xE2n B\u1EA3n (H\u1EA3i
+      Ph\xF2ng), cao 1,27 m, B\u1EA3o v\u1EADt qu\u1ED1c gia n\u0103m 2013."
+    adult: "Chu\xF4ng \u0111\u1ED3ng Vi\u1EC7t Nam c\xF3 quai h\xECnh \u0111\xF4i
+      r\u1ED3ng (b\u1ED3 lao) quay l\u01B0ng v\xE0o nhau, th\xE2n tr\u1EE5, vai vu\xF4ng,
+      mi\u1EC7ng loe; g\u1EDD n\u1ED5i chia th\xE2n th\xE0nh c\xE1c \xF4, trong \xF4
+      th\u01B0\u1EDDng kh\u1EAFc minh v\u0103n ghi n\u0103m \u0111\xFAc, ng\u01B0\u1EDDi
+      c\xFAng ti\u1EC1n; n\xFAm g\xF5 th\u01B0\u1EDDng h\xECnh hoa sen. Chu\xF4ng
+      ch\xF9a V\xE2n B\u1EA3n (th\u1EBF k\u1EF7 XIII, v\u1EDBt \u0111\u01B0\u1EE3c
+      \u1EDF v\xF9ng bi\u1EC3n \u0110\u1ED3 S\u01A1n n\u0103m 1958) cao 1,27 m, quai
+      \u0111\xF4i r\u1ED3ng, 6 n\xFAm g\xF5 h\xECnh sen, l\xE0 B\u1EA3o v\u1EADt
+      qu\u1ED1c gia \u0111\u1EE3t 2 (2013)."
+  clue:
+    child: "T\xECm chi\u1EBFc chu\xF4ng c\xF3 hai con r\u1ED3ng tr\xEAn \u0111\u1EC9nh."
+    student: "Hi\u1EC7n v\u1EADt b\u1EB1ng \u0111\u1ED3ng n\xE0y \u0111\u01B0\u1EE3c
+      \u0111\xE1nh trong ch\xF9a, quai h\xECnh r\u1ED3ng."
+    adult: "T\xECm ph\xE1p kh\xED b\u1EB1ng \u0111\u1ED3ng c\xF3 quai b\u1ED3 lao
+      v\xE0 n\xFAm g\xF5 h\xECnh sen."
+  modelPrefab: {fileID: 3286017376569326015, guid: d15d03b60501d664c9ed3148a5203723, type: 3}
+  thumbnail: {fileID: 21300000, guid: 06ad65f6d0a81a64d96204c3be7f9e5c, type: 3}
+  narration:
+    child: {fileID: 8300000, guid: 723953ffb71d61c46866f6ffeaab404a, type: 3}
+    student: {fileID: 8300000, guid: dd77ac04f1f83c74586fd277efa53a5c, type: 3}
+    adult: {fileID: 8300000, guid: 7a855f8dc1c006f4dbca8aafebfb6aee, type: 3}
+  yearFrom: 1009
+  yearTo: 1400
+  tapAction: bell
+  lightAnchors: []
+  lightPoints: []
+  hotspots:
+  - id: dragons
+    title: "Quai \u0111\xF4i r\u1ED3ng"
+    localPosition: {x: 0, y: 1.2695312, z: 0}
+    description:
+      child: "Hai con r\u1ED3ng l\xE0m quai \u0111\u1EC3 treo chu\xF4ng."
+      student: "Quai l\xE0 hai con r\u1ED3ng (b\u1ED3 lao) quay l\u01B0ng v\xE0o
+        nhau th\xE0nh v\xF2ng cung."
+      adult: "Quai b\u1ED3 lao: \u0111\xF4i r\u1ED3ng li\u1EC1n th\xE2n, \u0111\u1EA7u
+        quay ra hai ph\xEDa, mi\u1EC7ng h\xE1, d\xF9ng \u0111\u1EC3 treo chu\xF4ng."
+    anchor: {x: 0, y: 1, z: 0}
+  - id: panels
+    title: "C\xE1c \xF4 tr\xEAn th\xE2n"
+    localPosition: {x: 0, y: 0.76220703, z: -0.30810547}
+    description:
+      child: "Th\xE2n chu\xF4ng \u0111\u01B0\u1EE3c chia th\xE0nh nhi\u1EC1u \xF4."
+      student: "G\u1EDD n\u1ED5i chia th\xE2n chu\xF4ng th\xE0nh c\xE1c \xF4; trong
+        \xF4 th\u01B0\u1EDDng c\xF3 ch\u1EEF ghi n\u0103m \u0111\xFAc."
+      adult: "G\u1EDD n\u1ED5i chia \xF4; \xF4 tr\xEAn th\u01B0\u1EDDng kh\u1EAFc
+        minh v\u0103n ghi n\u0103m \u0111\xFAc, ng\u01B0\u1EDDi c\xFAng ti\u1EC1n,
+        l\xFD do \u0111\xFAc chu\xF4ng."
+    anchor: {x: 0, y: 0.6, z: -1}
+  - id: knob
+    title: "N\xFAm g\xF5 hoa sen"
+    localPosition: {x: 0.10449219, y: 0.38134766, z: -0.2998047}
+    description:
+      child: "Ch\u1ED7 \u0111\xE1nh chu\xF4ng c\xF3 h\xECnh b\xF4ng sen."
+      student: "Ng\u01B0\u1EDDi ta \u0111\xE1nh chu\xF4ng v\xE0o n\xFAm g\xF5 h\xECnh
+        hoa sen."
+      adult: "N\xFAm g\xF5 h\xECnh hoa sen n\u1EB1m tr\xEAn g\u1EDD ngang, l\xE0
+        \u0111i\u1EC3m \u0111\xE1nh chu\xF4ng."
+    anchor: {x: 0.35, y: 0.3, z: -1}
+  quiz:
+  - question: "Quai chu\xF4ng c\xF3 h\xECnh con g\xEC?"
+    options:
+    - "Con r\u1ED3ng"
+    - "Con c\xE1"
+    - "Con g\xE0"
+    - "Con r\xF9a"
+    correctIndex: 0
+    explanation: "Quai chu\xF4ng l\xE0 \u0111\xF4i r\u1ED3ng (b\u1ED3 lao)."
+    ages: 7
+  - question: "Chu\xF4ng \u0111\u01B0\u1EE3c l\xE0m b\u1EB1ng g\xEC?"
+    options:
+    - "G\u1ED7"
+    - "\u0110\u1ED3ng"
+    - "\u0110\xE1"
+    - "G\u1ED1m"
+    correctIndex: 1
+    explanation: "Chu\xF4ng \u0111\u01B0\u1EE3c \u0111\xFAc b\u1EB1ng \u0111\u1ED3ng."
+    ages: 7
+  - question: "N\xFAm \u0111\u1EC3 \u0111\xE1nh chu\xF4ng c\xF3 h\xECnh g\xEC?"
+    options:
+    - Hoa sen
+    - "Ng\xF4i sao"
+    - "M\u1EB7t tr\u1EDDi"
+    - Con chim
+    correctIndex: 0
+    explanation: "N\xFAm g\xF5 th\u01B0\u1EDDng c\xF3 h\xECnh hoa sen."
+    ages: 6
+  - question: "Ch\u1EEF kh\u1EAFc tr\xEAn chu\xF4ng th\u01B0\u1EDDng ghi \u0111i\u1EC1u
+      g\xEC?"
+    options:
+    - "N\u0103m \u0111\xFAc v\xE0 ng\u01B0\u1EDDi c\xFAng ti\u1EC1n"
+    - "Gi\xE1 b\xE1n chu\xF4ng"
+    - "T\xEAn ng\u01B0\u1EDDi \u0111\xE1nh chu\xF4ng"
+    - "L\u1ECBch \xE2m"
+    correctIndex: 0
+    explanation: "Minh v\u0103n ghi n\u0103m \u0111\xFAc, ng\u01B0\u1EDDi c\xFAng
+      ti\u1EC1n v\xE0 l\xFD do \u0111\xFAc chu\xF4ng."
+    ages: 4
